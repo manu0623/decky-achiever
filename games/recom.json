@@ -19,9 +19,10 @@
      "note": "Attack Sleights · 3 attack cards of the same type / Total value 10-15 · Reach level 2",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 0
      }
     },
     {
@@ -30,9 +31,10 @@
      "note": "Attack Sleights · 3 attack cards of the same type / Total value 20-23 · Reach level 7",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 2
      }
     },
     {
@@ -41,9 +43,10 @@
      "note": "Attack Sleights · 3 attack cards / Total value 24-26 · Reach level 12",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 4
      }
     },
     {
@@ -52,9 +55,10 @@
      "note": "Attack Sleights · 3 attack cards of differing types / Total value 10-15 · Reach level 17",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 1
      }
     },
     {
@@ -63,9 +67,10 @@
      "note": "Attack Sleights · 3 attack cards / Total value 0 or 27 · Reach level 22",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 3
      }
     },
     {
@@ -74,9 +79,10 @@
      "note": "Attack Sleights · 3 attack cards of differing types / Total value 20-23 · Reach level 27",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 5
      }
     },
     {
@@ -85,9 +91,10 @@
      "note": "Attack Sleights · 3 attack cards / Total value 1-6 · Reach level 42",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 6
      }
     },
     {
@@ -96,9 +103,10 @@
      "note": "Attack Sleights · 3 attack cards / Total value 7-9 · Reach level 52",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 7
      }
     },
     {
@@ -107,9 +115,10 @@
      "note": "Attack Sleights · Attack card + Donald + Goofy · Reach Floor 13",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 8
      }
     },
     {
@@ -118,9 +127,10 @@
      "note": "Magic Sleights · Fire + Fire · Unlock the Fire card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 9
      }
     },
     {
@@ -129,9 +139,10 @@
      "note": "Magic Sleights · Fire + Fire + Fire · Unlock the Fire card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 16
      }
     },
     {
@@ -140,9 +151,10 @@
      "note": "Magic Sleights · Blizzard + Blizzard · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 10
      }
     },
     {
@@ -151,9 +163,10 @@
      "note": "Magic Sleights · Blizzard + Blizzard + Blizzard · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 17
      }
     },
     {
@@ -162,9 +175,10 @@
      "note": "Magic Sleights · Thunder + Thunder · Unlock the Thunder card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 11
      }
     },
     {
@@ -173,9 +187,10 @@
      "note": "Magic Sleights · Thunder + Thunder + Thunder · Unlock the Thunder card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 18
      }
     },
     {
@@ -184,9 +199,10 @@
      "note": "Magic Sleights · Cure + Cure · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 12
      }
     },
     {
@@ -195,9 +211,10 @@
      "note": "Magic Sleights · Cure + Cure + Cure · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 19
      }
     },
     {
@@ -206,9 +223,10 @@
      "note": "Magic Sleights · Gravity + Gravity · Unlock the Gravity card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 13
      }
     },
     {
@@ -217,9 +235,10 @@
      "note": "Magic Sleights · Gravity + Gravity + Gravity · Unlock the Gravity card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 20
      }
     },
     {
@@ -228,9 +247,10 @@
      "note": "Magic Sleights · Stop + Stop · Unlock the Stop card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 14
      }
     },
     {
@@ -239,9 +259,10 @@
      "note": "Magic Sleights · Stop + Stop + Stop · Unlock the Stop card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 21
      }
     },
     {
@@ -250,9 +271,10 @@
      "note": "Magic Sleights · Aero + Aero · Unlock the Aero card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 15
      }
     },
     {
@@ -261,9 +283,10 @@
      "note": "Magic Sleights · Aero + Aero + Aero · Unlock the Aero card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 22
      }
     },
     {
@@ -272,9 +295,10 @@
      "note": "Magic Sleights · Stop + Gravity + Aero · Treasure chest in any bounty room in Twilight Town",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 39
      }
     },
     {
@@ -283,9 +307,10 @@
      "note": "Magic Sleights · Stop + Aero + Aero · Treasure chest in Room of Rewards in Agrabah",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 40
      }
     },
     {
@@ -294,9 +319,10 @@
      "note": "Magic Sleights · Blizzard + attack card + attack card · Treasure chest in any bounty room in Olympus Coliseum",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 24
      }
     },
     {
@@ -305,9 +331,10 @@
      "note": "Magic Sleights · Cure + Gravity + Aero · Treasure chest in Room of Rewards in Wonderland",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 44
      }
     },
     {
@@ -316,9 +343,10 @@
      "note": "Magic Sleights · Fire + attack card + attack card · Treasure chest in any bounty room in Monstro",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 23
      }
     },
     {
@@ -327,9 +355,10 @@
      "note": "Magic Sleights · Blizzard + Fire + Aero · Treasure chest in Room of Rewards in Monstro",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 33
      }
     },
     {
@@ -338,9 +367,10 @@
      "note": "Magic Sleights · Summon card + Summon card + Jack / Simba + Mushu + Item card · Earned at the start of Halloween Town",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 43
      }
     },
     {
@@ -349,9 +379,10 @@
      "note": "Magic Sleights · Summon card + Magic card + Jack / Bambi + Blizzard + Item card · Treasure chest in any bounty room in Halloween Town",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 45
      }
     },
     {
@@ -360,9 +391,10 @@
      "note": "Magic Sleights · Gravity + Stop + Magic card · Treasure chest in Room of Rewards in Halloween Town",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 41
      }
     },
     {
@@ -371,9 +403,10 @@
      "note": "Magic Sleights · Simba + Attack card + Attack card · Treasure chest in any bounty room in Atlantica",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 36
      }
     },
     {
@@ -382,9 +415,10 @@
      "note": "Magic Sleights · Aero + Blizzard + Magic card · Treasure chest in any bounty room in Atlantica",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 32
      }
     },
     {
@@ -393,9 +427,10 @@
      "note": "Magic Sleights · Gravity + Simba + Magic card · Treasure chest in Room of Rewards in Atlantica",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 38
      }
     },
     {
@@ -404,9 +439,10 @@
      "note": "Magic Sleights · Magic card + Magic card + Peter Pan / Stop + Aero + Item card · Treasure chest in any bounty room in Neverland",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 46
      }
     },
     {
@@ -415,9 +451,10 @@
      "note": "Magic Sleights · Thunder + Attack card + Attack card · Treasure chest in Room of Rewards in Neverland",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 25
      }
     },
     {
@@ -426,9 +463,10 @@
      "note": "Magic Sleights · Genie + Tinker Bell + Summon card · Find Pigglet in the 100 Acre Wood",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 42
      }
     },
     {
@@ -437,9 +475,10 @@
      "note": "Magic Sleights · Fire + Fire + Gravity · Clear Balloon Glider in the 100 Acre Wood",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 28
      }
     },
     {
@@ -448,9 +487,10 @@
      "note": "Magic Sleights · Cloud + Attack card + Attack card · Treasure chest in any bounty room in Hollow Bastion",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 26
      }
     },
     {
@@ -459,9 +499,10 @@
      "note": "Magic Sleights · Gravity + Gravity + Attack card · Defeat Riku in Floor 8",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 34
      }
     },
     {
@@ -470,9 +511,10 @@
      "note": "Magic Sleights · Stop + Attack card + Attack card · Reach level 32",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 35
      }
     },
     {
@@ -481,9 +523,10 @@
      "note": "Magic Sleights · Aero + Gravity + Summon card · Reach level 37",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 37
      }
     },
     {
@@ -492,9 +535,10 @@
      "note": "Magic Sleights · Blizzard + Blizzard + Stop · Defeat Vexen in Floor 10",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 31
      }
     },
     {
@@ -503,9 +547,10 @@
      "note": "Magic Sleights · Aero + Attack card + Attack card · Treasure chest in any bounty room in Destiny Islands",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 27
      }
     },
     {
@@ -514,9 +559,10 @@
      "note": "Magic Sleights · Mega-Ether + Megalixir + Item card · Reach level 47",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 47
      }
     },
     {
@@ -525,9 +571,10 @@
      "note": "Magic Sleights · Aero + Fire + Fire · Treasure chest in any bounty room in Castle Oblivion",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 29
      }
     },
     {
@@ -536,9 +583,10 @@
      "note": "Magic Sleights · Mushu + Fire + Fire · Reach level 57",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 30
      }
     },
     {
@@ -547,9 +595,10 @@
      "note": "Summon Sleights · Simba + Simba · Unlock the Simba card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 48
      }
     },
     {
@@ -558,9 +607,10 @@
      "note": "Summon Sleights · Simba + Simba + Simba · Unlock the Simba card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 49
      }
     },
     {
@@ -569,9 +619,10 @@
      "note": "Summon Sleights · Genie + Genie · Unlock the Genie card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 57
      }
     },
     {
@@ -580,9 +631,10 @@
      "note": "Summon Sleights · Genie + Genie + Genie · Unlock the Genie card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 58
      }
     },
     {
@@ -591,9 +643,10 @@
      "note": "Summon Sleights · Cloud + Cloud · Unlock the Cloud card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 61
      }
     },
     {
@@ -602,9 +655,10 @@
      "note": "Summon Sleights · Cloud + Stop + Attack card · Clear Veggie Panic in the 100 Acre Wood",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 63
      }
     },
     {
@@ -613,9 +667,10 @@
      "note": "Summon Sleights · Cloud + Cloud + Cloud · Unlock the Cloud card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 62
      }
     },
     {
@@ -624,9 +679,10 @@
      "note": "Summon Sleights · Dumbo + Dumbo · Unlock the Dumbo card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 50
      }
     },
     {
@@ -635,9 +691,10 @@
      "note": "Summon Sleights · Dumbo + Dumbo + Dumbo · Unlock the Dumbo card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 51
      }
     },
     {
@@ -646,9 +703,10 @@
      "note": "Summon Sleights · Tinker Bell + Tinker Bell · Unlock the Tinker Bell card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 59
      }
     },
     {
@@ -657,9 +715,10 @@
      "note": "Summon Sleights · Tinker Bell + Tinker Bell + Tinker Bell · Unlock the Tinker Bell card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 60
      }
     },
     {
@@ -668,9 +727,10 @@
      "note": "Summon Sleights · Bambi + Bambi · Unlock the Bambi card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 52
      }
     },
     {
@@ -679,9 +739,10 @@
      "note": "Summon Sleights · Bambi + Bambi + Bambi · Unlock the Bambi card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 53
      }
     },
     {
@@ -690,9 +751,10 @@
      "note": "Summon Sleights · Bambi + Attack card + Attack card · Clear Tigger's Jump-a-Thon in the 100 Acre Wood",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 54
      }
     },
     {
@@ -701,9 +763,10 @@
      "note": "Summon Sleights · Mushu + Mushu · Unlock the Mushu card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 55
      }
     },
     {
@@ -712,9 +775,10 @@
      "note": "Summon Sleights · Mushu + Mushu + Mushu · Unlock the Mushu card",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 56
      }
     },
     {
@@ -723,9 +787,10 @@
      "note": "Friend Sleights · Donald + Donald · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 64
      }
     },
     {
@@ -734,9 +799,10 @@
      "note": "Friend Sleights · Donald + Donald + Donald · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 65
      }
     },
     {
@@ -745,9 +811,10 @@
      "note": "Friend Sleights · Donald + Fire · Treasure chest in Room of Rewards in Twilight Town",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 66
      }
     },
     {
@@ -756,9 +823,10 @@
      "note": "Friend Sleights · Goofy + Goofy · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 67
      }
     },
     {
@@ -767,9 +835,10 @@
      "note": "Friend Sleights · Goofy + Goofy + Goofy · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 68
      }
     },
     {
@@ -778,9 +847,10 @@
      "note": "Friend Sleights · Goofy + Attack card · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 69
      }
     },
     {
@@ -789,9 +859,10 @@
      "note": "Friend Sleights · Goofy + Donald + Attack card · Received by default",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 70
      }
     },
     {
@@ -800,9 +871,10 @@
      "note": "Friend Sleights · Pluto + Pluto · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 81
      }
     },
     {
@@ -811,9 +883,10 @@
      "note": "Friend Sleights · Pluto + Pluto + Pluto · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 82
      }
     },
     {
@@ -822,9 +895,10 @@
      "note": "Friend Sleights · Aladdin + Aladdin · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 71
      }
     },
     {
@@ -833,9 +907,10 @@
      "note": "Friend Sleights · Aladdin + Aladdin + Aladdin · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 72
      }
     },
     {
@@ -844,9 +919,10 @@
      "note": "Friend Sleights · Jack + Jack · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 73
      }
     },
     {
@@ -855,9 +931,10 @@
      "note": "Friend Sleights · Jack + Jack + Jack · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 74
      }
     },
     {
@@ -866,9 +943,10 @@
      "note": "Friend Sleights · Ariel + Ariel · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 75
      }
     },
     {
@@ -877,9 +955,10 @@
      "note": "Friend Sleights · Ariel + Ariel + Ariel · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 76
      }
     },
     {
@@ -888,9 +967,10 @@
      "note": "Friend Sleights · Peter Pan + Peter Pan · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 77
      }
     },
     {
@@ -899,9 +979,10 @@
      "note": "Friend Sleights · Peter Pan + Peter Pan + Peter Pan · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 78
      }
     },
     {
@@ -910,9 +991,10 @@
      "note": "Friend Sleights · The Beast + The Beast · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 79
      }
     },
     {
@@ -921,9 +1003,10 @@
      "note": "Friend Sleights · The Beast + The Beast + The Beast · Unlocked during the story",
      "target": 1,
      "mode": "sora",
-     "manual": true,
      "check": {
-      "type": "manual"
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 80
      }
     }
    ]

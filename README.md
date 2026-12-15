@@ -1,7 +1,11 @@
-# Checklist lists for Kingdom Hearts
+# Checklist lists
 
-This repository holds the checklist data for the **Checklist** plugin for Decky
+This repository holds the checklist lists for the **Checklist** plugin for Decky
 Loader on the Steam Deck.
+
+The lists are not tied to one game. Every Steam game can have its own list file,
+and the plugin shows the list of the game you are playing. Right now this
+repository has one list: Kingdom Hearts Final Mix. More games can be added.
 
 ## What the plugin does
 
@@ -13,7 +17,13 @@ The plugin reads your save file and ticks the rows for you. You do not have to
 remember what you already did. Open the menu, look at the list, and see what is
 left.
 
-For Kingdom Hearts Final Mix the list covers:
+## The lists in this repository
+
+| Game | AppID | File |
+| --- | --- | --- |
+| Kingdom Hearts Final Mix | 2552430 | `kh1fm.json` |
+
+The Kingdom Hearts Final Mix list covers:
 
 - Ansem's Reports, Characters and the 101 Dalmatians
 - Treasures, Trinity Marks and the Coliseum
@@ -32,7 +42,7 @@ Press A on it to tick it, and press A again to clear it.
 ## The files
 
 - `index.json` tells the plugin which games have a list.
-- `kh1fm.json` is the list for Kingdom Hearts Final Mix (AppID 2552430).
+- Each list file is named after its game, for example `kh1fm.json`.
 
 The plugin downloads these files when you press **Download lists** in the
 panel. If the download fails, the plugin keeps the copy that came with it, so

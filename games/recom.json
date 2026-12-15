@@ -5500,7 +5500,7 @@
      "check": {
       "type": "flag",
       "field": "minigames",
-      "index": 0
+      "index": 5
      }
     },
     {
@@ -5512,7 +5512,7 @@
      "check": {
       "type": "flag",
       "field": "minigames",
-      "index": 1
+      "index": 4
      }
     },
     {
@@ -5524,7 +5524,7 @@
      "check": {
       "type": "flag",
       "field": "minigames",
-      "index": 2
+      "index": 3
      }
     },
     {
@@ -5536,7 +5536,7 @@
      "check": {
       "type": "flag",
       "field": "minigames",
-      "index": 3
+      "index": 2
      }
     },
     {
@@ -5548,7 +5548,7 @@
      "check": {
       "type": "flag",
       "field": "minigames",
-      "index": 4
+      "index": 1
      }
     },
     {
@@ -5560,7 +5560,7 @@
      "check": {
       "type": "flag",
       "field": "minigames",
-      "index": 5
+      "index": 0
      }
     }
    ]

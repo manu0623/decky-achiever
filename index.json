@@ -21,6 +21,13 @@
    "title": "Kingdom Hearts II Final Mix",
    "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
    "file": "games/kh2fm.json"
+  },
+  {
+   "id": "khbbsfm",
+   "appid": 2552430,
+   "title": "Kingdom Hearts Birth by Sleep Final Mix",
+   "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
+   "file": "games/khbbsfm.json"
   }
  ]
 }

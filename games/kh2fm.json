@@ -14238,9 +14238,10 @@
      "note": "Obtain the following materials: Material/G x31, Blizzard/G x1, Thunder/G x2, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 0
+     }
     },
     {
      "id": "blueprints.highwind-lv-2",
@@ -14248,9 +14249,10 @@
      "note": "Obtain the following materials: Material/G x44, Fire/G x1, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 3
+     }
     },
     {
      "id": "blueprints.highwind-lv-3",
@@ -14258,9 +14260,10 @@
      "note": "Obtain the following materials: Material/G x49, Fire/G x1, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 6
+     }
     },
     {
      "id": "blueprints.highwind-lv-4",
@@ -14268,9 +14271,10 @@
      "note": "Obtain the following materials: Material/G x52, Blizzard/G x1, Gravity/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 9
+     }
     },
     {
      "id": "blueprints.highwind-lv-5",
@@ -14278,9 +14282,10 @@
      "note": "Obtain the following materials: Material/G x72, Fire/G x1, Blizzard/G x1, Gravity/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 12
+     }
     },
     {
      "id": "blueprints.highwind-lv-6",
@@ -14288,9 +14293,10 @@
      "note": "Obtain the following materials: Material/G x112, Fire/G x1, Blizzard/G x1, Comet/G x1, Thunder/G x2, Vernier/G x4, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 15
+     }
     },
     {
      "id": "blueprints.highwind-lv-7",
@@ -14298,9 +14304,10 @@
      "note": "Obtain the following materials: Material/G x82, Fire/G x1, Blizzard/G x1, Thunder/G x3, Vernier/G x4, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 18
+     }
     },
     {
      "id": "blueprints.highwind-lv-8",
@@ -14308,9 +14315,10 @@
      "note": "Obtain the following materials: Material/G x122, Fire/G x1, Blizzard/G x1, Comet/G x1, Ultima/G x1, Vernier/G x2, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 22
+     }
     },
     {
      "id": "blueprints.highwind-peak",
@@ -14318,9 +14326,10 @@
      "note": "Obtain the following materials: Material/G x138, Fire/G x1, Blizzard/G x1, Comet/G x1, Thunder/G x3, Vernier/G x4, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 25
+     }
     },
     {
      "id": "blueprints.invincible-lv-1",
@@ -14328,9 +14337,10 @@
      "note": "Obtain the following materials: Material/G x31, Fire/G x1, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Bubble Helm/G x1, Square Light/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 1
+     }
     },
     {
      "id": "blueprints.invincible-lv-2",
@@ -14338,9 +14348,10 @@
      "note": "Obtain the following materials: Material/G x38, Fire/G x3, Thunder/G x1, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 4
+     }
     },
     {
      "id": "blueprints.invincible-lv-3",
@@ -14348,9 +14359,10 @@
      "note": "Obtain the following materials: Material/G x44, Fire/G x1, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Flat Helm/G x1, Square Light/G x2",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 7
+     }
     },
     {
      "id": "blueprints.invincible-lv-4",
@@ -14358,9 +14370,10 @@
      "note": "Obtain the following materials: Material/G x60, Fire/G x1, Thunder/G x1, Sphere Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 10
+     }
     },
     {
      "id": "blueprints.invincible-lv-5",
@@ -14368,9 +14381,10 @@
      "note": "Obtain the following materials: Material/G x81, Fire/G x2, Blizzard/G x1, Thunder/G x1, Vernier/G x2, Booster/G x1, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 13
+     }
     },
     {
      "id": "blueprints.invincible-lv-6",
@@ -14378,9 +14392,10 @@
      "note": "Obtain the following materials: Material/G x81, Fire/G x2, Blizzard/G x1, Thunder/G x1, Vernier/G x2, Booster/G x1, Bubble Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 16
+     }
     },
     {
      "id": "blueprints.invincible-lv-7",
@@ -14388,9 +14403,10 @@
      "note": "Obtain the following materials: Material/G x113, Fira/G x1, Blizzara/G x1, Thunder/G x1, Booster/G x1, Bubble Helm/G x1, Shield/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 20
+     }
     },
     {
      "id": "blueprints.invincible-lv-8",
@@ -14398,9 +14414,10 @@
      "note": "Obtain the following materials: Material/G x50, Firaga/G x1, Blizzaga/G x1, Thunder/G x1, Booster/G x1, Sphere Helm/G x1, Round Light/G x2",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 23
+     }
     },
     {
      "id": "blueprints.invincible-peak",
@@ -14408,9 +14425,10 @@
      "note": "Obtain the following materials: Material/G x169, Fire/G x1, Fira/G x1, Blizzara/G x1, Meteor/G x1, Booster/G x1, Bubble Helm/G x1, Shield/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 27
+     }
     },
     {
      "id": "blueprints.falcon-lv-1",
@@ -14418,9 +14436,10 @@
      "note": "Obtain the following materials: Material/G x39, Fire/G x1, Blizzard/G x2, Gravity/G x1, Thunder/G x1, Vernier/G x2, Flat Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 2
+     }
     },
     {
      "id": "blueprints.falcon-lv-2",
@@ -14428,9 +14447,10 @@
      "note": "Obtain the following materials: Material/G x48, Fire/G x4, Blizzard/G x1, Thunder/G x2, Vernier/G x2, Flat Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 5
+     }
     },
     {
      "id": "blueprints.falcon-lv-3",
@@ -14438,9 +14458,10 @@
      "note": "Obtain the following materials: Material/G x52, Fira/G x1, Blizzara/G x1, Thunder/G x2, Vernier/G x2, Flat Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 8
+     }
     },
     {
      "id": "blueprints.falcon-lv-4",
@@ -14448,9 +14469,10 @@
      "note": "Obtain the following materials: Material/G x47, Fire/G x1, Fira/G x1, Blizzara/G x1, Thundara/G x1, Vernier/G x2, Flat Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 11
+     }
     },
     {
      "id": "blueprints.falcon-lv-5",
@@ -14458,9 +14480,10 @@
      "note": "Obtain the following materials: Material/G x68, Fire/G x4, Blizzard/G x2, Thunder/G x2, Vernier/G x2, Solid Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 14
+     }
     },
     {
      "id": "blueprints.falcon-lv-6",
@@ -14468,9 +14491,10 @@
      "note": "Obtain the following materials: Material/G x108, Fire/G x2, Blizzara/G x1, Comet/G x1, Thunder/G x2, Vernier/G x2, Solid Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 17
+     }
     },
     {
      "id": "blueprints.falcon-lv-7",
@@ -14478,9 +14502,10 @@
      "note": "Obtain the following materials: Material/G x77, Fira/G x1, Blizzard/G x1, Gravira/G x1, Thunder/G x2, Vernier/G x2, Solid Helm/G x1, Radar/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 21
+     }
     },
     {
      "id": "blueprints.falcon-lv-8",
@@ -14488,9 +14513,10 @@
      "note": "Obtain the following materials: Material/G x28, Firaga/G x1, Blizzaga/G x1, Ultima/G x1, Vernier/G x2, Solid Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 24
+     }
     },
     {
      "id": "blueprints.falcon-peak",
@@ -14498,9 +14524,10 @@
      "note": "Obtain the following materials: Material/G x126, Blizzaga/G x1, Graviga/G x1, Meteor/G x1, Thunder/G x1, Vernier/G x2, Solid Helm/G x1",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_blueprints",
+      "index": 28
+     }
     },
     {
      "id": "blueprints.highwind-2",

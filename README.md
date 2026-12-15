@@ -5,8 +5,9 @@ Loader on the Steam Deck.
 
 The lists are not tied to one game. Every Steam game can have its own list file,
 and the plugin shows the list of the game you are playing. Right now this
-repository has three lists: Kingdom Hearts Final Mix, Kingdom Hearts
-Re:Chain of Memories and Kingdom Hearts II Final Mix. More games can be added.
+repository has four lists: Kingdom Hearts Final Mix, Kingdom Hearts
+Re:Chain of Memories, Kingdom Hearts II Final Mix and Kingdom Hearts Birth
+by Sleep Final Mix. More games can be added.
 
 ## What the plugin does
 
@@ -25,6 +26,7 @@ left.
 | Kingdom Hearts Final Mix | 2552430 | `games/kh1fm.json` |
 | Kingdom Hearts Re:Chain of Memories | 2552430 | `games/recom.json` |
 | Kingdom Hearts II Final Mix | 2552430 | `games/kh2fm.json` |
+| Kingdom Hearts Birth by Sleep Final Mix | 2552430 | `games/khbbsfm.json` |
 
 The Kingdom Hearts Final Mix list covers:
 
@@ -49,6 +51,16 @@ Underworld Cups, Gummi Ship Missions and Blueprints, and all trophies with a
 Steam equivalent. Some Characters, Missions and Gummi Ship rows have no proven
 save field and are ticked with `✎`; the other rows come from the save file,
 except the trophies, which come from Steam.
+
+The Kingdom Hearts Birth by Sleep Final Mix list covers Achievements, Treasures,
+Character Files, The Unversed, Command Collection, Game Records, Secret
+Reports, Stickers, Flavors, Ice Creams, Finish Commands, Mirage Arena, Unversed
+Missions and In-game Trophies for Terra, Ventus and Aqua. The save gives
+clear proof for Achievements, the Mirage Arena battles, the arena medal,
+battle and time records, Ice Cream Beat clears, Rumble Racing records,
+Unversed battle missions and the Clockwork trophy; rows without a proven save
+field stay manual with `✎`.
+Rows for another character show `—` until you pick a slot of that character.
 
 ## How the progress is read
 

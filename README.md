@@ -21,7 +21,7 @@ left.
 
 | Game | AppID | File |
 | --- | --- | --- |
-| Kingdom Hearts Final Mix | 2552430 | `kh1fm.json` |
+| Kingdom Hearts Final Mix | 2552430 | `games/kh1fm.json` |
 
 The Kingdom Hearts Final Mix list covers:
 
@@ -42,7 +42,9 @@ Press A on it to tick it, and press A again to clear it.
 ## The files
 
 - `index.json` tells the plugin which games have a list.
-- Each list file is named after its game, for example `kh1fm.json`.
+- `games/` holds one file per game, named after the game, for example
+  `games/kh1fm.json`. The folder keeps the top of the repository small when
+  many games are added.
 
 The plugin downloads these files when you press **Download lists** in the
 panel. If the download fails, the plugin keeps the copy that came with it, so
@@ -54,7 +56,7 @@ Add one entry to `index.json`:
 
 ```json
 { "id": "kh1fm", "appid": 2552430, "title": "Kingdom Hearts Final Mix",
-  "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX", "file": "kh1fm.json" }
+  "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX", "file": "games/kh1fm.json" }
 ```
 
 Then add the list file next to it. A list file has a `save` pattern and a

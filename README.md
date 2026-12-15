@@ -5,8 +5,8 @@ Loader on the Steam Deck.
 
 The lists are not tied to one game. Every Steam game can have its own list file,
 and the plugin shows the list of the game you are playing. Right now this
-repository has two lists: Kingdom Hearts Final Mix and Kingdom Hearts
-Re:Chain of Memories. More games can be added.
+repository has three lists: Kingdom Hearts Final Mix, Kingdom Hearts
+Re:Chain of Memories and Kingdom Hearts II Final Mix. More games can be added.
 
 ## What the plugin does
 
@@ -24,6 +24,7 @@ left.
 | --- | --- | --- |
 | Kingdom Hearts Final Mix | 2552430 | `games/kh1fm.json` |
 | Kingdom Hearts Re:Chain of Memories | 2552430 | `games/recom.json` |
+| Kingdom Hearts II Final Mix | 2552430 | `games/kh2fm.json` |
 
 The Kingdom Hearts Final Mix list covers:
 
@@ -40,6 +41,14 @@ from the save file, except the trophies, which come from Steam. One save slot
 holds one story (Sora or Riku), so the rows of the other story show `—` until
 you pick a slot of that story. PlayStation-only trophies with no Steam
 equivalent are left out.
+
+The Kingdom Hearts II Final Mix list covers Secret Ansem Reports,
+Characters, the Heartless and Nobodies, Treasures, Puzzles, Missions,
+Minigames, Limits, Synthesis Recipes, Lists and Materials, Mushroom XIII,
+Underworld Cups, Gummi Ship Missions and Blueprints, and all trophies with a
+Steam equivalent. Characters, Missions and Gummi Ship rows are ticked with
+`✎`; the other rows come from the save file, except the trophies, which come
+from Steam.
 
 ## How the progress is read
 

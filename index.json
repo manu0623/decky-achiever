@@ -14,6 +14,13 @@
    "title": "Kingdom Hearts Re:Chain of Memories",
    "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
    "file": "games/recom.json"
+  },
+  {
+   "id": "kh2fm",
+   "appid": 2552430,
+   "title": "Kingdom Hearts II Final Mix",
+   "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
+   "file": "games/kh2fm.json"
   }
  ]
 }

@@ -5570,16 +5570,6 @@
    "title": "Achievements",
    "items": [
     {
-     "id": "achievements.manual-chain-of-memories-complete-master",
-     "name": "CHAIN OF MEMORIES Complete Master",
-     "note": "Platinum · Obtained all trophies. (PS3/PS4 only) · Check this by hand: Steam has no entry for this trophy.",
-     "target": 1,
-     "manual": true,
-     "check": {
-      "type": "manual"
-     }
-    },
-    {
      "id": "achievements.game-clear-proud-with-sora",
      "name": "Game Clear: Proud with Sora",
      "note": "Gold · Clear Proud Mode with Sora and watched the ending.",

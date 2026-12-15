@@ -3026,7 +3026,7 @@
     {
      "id": "treasures.manual-agrabah-25",
      "name": "Thundara-G — Cave of Wonders: Silent Chamber",
-     "note": "Agrabah · Examine Blue Trinity 12 in the center of the area. · Check this by hand: the save stores one bit for two chests.",
+     "note": "Agrabah · Examine Blue Trinity 12 in the center of the area. · Check this with ✎: the save stores one bit for two chests.",
      "target": 1,
      "manual": true,
      "check": {
@@ -3120,7 +3120,7 @@
     {
      "id": "treasures.manual-agrabah-33",
      "name": "Haste2-G — Cave of Wonders: Hidden Room",
-     "note": "Agrabah · Examine Yellow Trinity 3 and interact with the statue. · Check this by hand: the save stores one bit for two chests.",
+     "note": "Agrabah · Examine Yellow Trinity 3 and interact with the statue. · Check this with ✎: the save stores one bit for two chests.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5676,7 +5676,7 @@
     {
      "id": "treasures.manual-atlantica-1",
      "name": "Mythril — Undersea Valley",
-     "note": "Atlantica · Strike the clam in the covered alcove along the east wall, near the previous clam. · Check this by hand: the save has no single bit for this one.",
+     "note": "Atlantica · Strike the clam in the covered alcove along the east wall, near the previous clam. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5686,7 +5686,7 @@
     {
      "id": "treasures.manual-atlantica-2",
      "name": "Cottage — Undersea Valley",
-     "note": "Atlantica · Strike the clam on the platform along the west wall. · Check this by hand: the save has no single bit for this one.",
+     "note": "Atlantica · Strike the clam on the platform along the west wall. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5696,7 +5696,7 @@
     {
      "id": "treasures.manual-atlantica-3",
      "name": "Mega-Ether — Undersea Gorge",
-     "note": "Atlantica · Strike the clam on a platform in the center of the area. · Check this by hand: the save has no single bit for this one.",
+     "note": "Atlantica · Strike the clam on a platform in the center of the area. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5706,7 +5706,7 @@
     {
      "id": "treasures.manual-atlantica-4",
      "name": "Mega-Ether — Triton's Palace",
-     "note": "Atlantica · Strike the clam on the ocean floor in the corner, near three pillars. · Check this by hand: the save has no single bit for this one.",
+     "note": "Atlantica · Strike the clam on the ocean floor in the corner, near three pillars. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5716,7 +5716,7 @@
     {
      "id": "treasures.manual-atlantica-5",
      "name": "Elixir — Triton's Palace",
-     "note": "Atlantica · Strike the clam on the ocean floor, between the large shell structure and the entrance to the Throne Room. · Check this by hand: the save has no single bit for this one.",
+     "note": "Atlantica · Strike the clam on the ocean floor, between the large shell structure and the entrance to the Throne Room. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5726,7 +5726,7 @@
     {
      "id": "treasures.manual-atlantica-6",
      "name": "Crystal Trident — Sunken Ship: Below Deck",
-     "note": "Atlantica · In a chest towards the back of the ship, near the broken window. · Check this by hand: the save has no single bit for this one.",
+     "note": "Atlantica · In a chest towards the back of the ship, near the broken window. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5736,7 +5736,7 @@
     {
      "id": "treasures.manual-halloween-town-7",
      "name": "Elixir — Guillotine Square",
-     "note": "Halloween Town · Ring the spider doorbell on the house three times. · Check this by hand: the save has no single bit for this one.",
+     "note": "Halloween Town · Ring the spider doorbell on the house three times. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5746,7 +5746,7 @@
     {
      "id": "treasures.manual-halloween-town-8",
      "name": "Torn Page — Research Lab",
-     "note": "Halloween Town · Examine the bookcase. · Check this by hand: the save has no single bit for this one.",
+     "note": "Halloween Town · Examine the bookcase. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5756,7 +5756,7 @@
     {
      "id": "treasures.manual-halloween-town-9",
      "name": "Ether — Oogie's Manor",
-     "note": "Halloween Town · Right outside the entrance to the manor. After completing this world's story, it will appear in a hole in the center of Manor Ruins. · Check this by hand: the save has no single bit for this one.",
+     "note": "Halloween Town · Right outside the entrance to the manor. After completing this world's story, it will appear in a hole in the center of Manor Ruins. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5766,7 +5766,7 @@
     {
      "id": "treasures.manual-halloween-town-10",
      "name": "Ether — Oogie's Manor",
-     "note": "Halloween Town · Right after the crossing the entrance door to the manor. After completing this world's story, it will appear in a hole in the center of Manor Ruins. · Check this by hand: the save has no single bit for this one.",
+     "note": "Halloween Town · Right after the crossing the entrance door to the manor. After completing this world's story, it will appear in a hole in the center of Manor Ruins. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5776,7 +5776,7 @@
     {
      "id": "treasures.manual-hollow-bastion-11",
      "name": "Mythril — Lift Stop",
-     "note": "Hollow Bastion · Examine the node in the corner; this area accessible from passage through the Waterway. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hollow Bastion · Examine the node in the corner; this area accessible from passage through the Waterway. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5786,7 +5786,7 @@
     {
      "id": "treasures.manual-hundred-acre-wood-12",
      "name": "Mega-Ether — Pooh's House",
-     "note": "Hundred Acre Wood · Strike the chimney on the roof; the item will fall onto the floor inside. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hundred Acre Wood · Strike the chimney on the roof; the item will fall onto the floor inside. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5796,7 +5796,7 @@
     {
      "id": "treasures.manual-hundred-acre-wood-13",
      "name": "Elixir — Pooh's House",
-     "note": "Hundred Acre Wood · Open the cabinet in the corner. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hundred Acre Wood · Open the cabinet in the corner. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5806,7 +5806,7 @@
     {
      "id": "treasures.manual-hundred-acre-wood-14",
      "name": "Mythril — Bouncing Spot",
-     "note": "Hundred Acre Wood · Strike the darkened part of the log near the back of the area. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hundred Acre Wood · Strike the darkened part of the log near the back of the area. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5816,7 +5816,7 @@
     {
      "id": "treasures.manual-hundred-acre-wood-15",
      "name": "Shield2-G — Bouncing Spot",
-     "note": "Hundred Acre Wood · Jump into the hole in the top of the tree nearest Pooh; use the see-saw with Tigger. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hundred Acre Wood · Jump into the hole in the top of the tree nearest Pooh; use the see-saw with Tigger. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5826,7 +5826,7 @@
     {
      "id": "treasures.manual-hundred-acre-wood-16",
      "name": "Rare Fruit — Bouncing Spot",
-     "note": "Hundred Acre Wood · Use the see-saw with Roo. / *Rare fruits can be exchanged with Owl for the following prizes: Power Up, Defense Up, Mythril Shard, AP Up, Orichalcum. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hundred Acre Wood · Use the see-saw with Roo. / *Rare fruits can be exchanged with Owl for the following prizes: Power Up, Defense Up, Mythril Shard, AP Up, Orichalcum. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5836,7 +5836,7 @@
     {
      "id": "treasures.manual-hundred-acre-wood-17",
      "name": "Rare Fruit — Bouncing Spot",
-     "note": "Hundred Acre Wood · Use the see-saw with Roo. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hundred Acre Wood · Use the see-saw with Roo. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5846,7 +5846,7 @@
     {
      "id": "treasures.manual-hundred-acre-wood-18",
      "name": "Rare Fruit — Bouncing Spot",
-     "note": "Hundred Acre Wood · Step on a tree stump in the corner to activate a geyser. Jump on the floating tree stump. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hundred Acre Wood · Step on a tree stump in the corner to activate a geyser. Jump on the floating tree stump. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5856,7 +5856,7 @@
     {
      "id": "treasures.manual-hundred-acre-wood-19",
      "name": "Rare Fruit — Bouncing Spot",
-     "note": "Hundred Acre Wood · Step on a tree stump in the corner to activate a geyser. Jump on the floating platform, and from there, jump onto some tree leaves. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hundred Acre Wood · Step on a tree stump in the corner to activate a geyser. Jump on the floating platform, and from there, jump onto some tree leaves. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5866,7 +5866,7 @@
     {
      "id": "treasures.manual-hundred-acre-wood-20",
      "name": "Rare Fruit — Bouncing Spot",
-     "note": "Hundred Acre Wood · Use the see-saw with Tigger, then jump or Glide through the branches and tree leaves. · Check this by hand: the save has no single bit for this one.",
+     "note": "Hundred Acre Wood · Use the see-saw with Tigger, then jump or Glide through the branches and tree leaves. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5876,7 +5876,7 @@
     {
      "id": "treasures.manual-neverland-21",
      "name": "Aero upgrade — Ship: Hold",
-     "note": "Neverland · Red chest after examining Yellow Trinity 4 in the Hold. · Check this by hand: the save has no single bit for this one.",
+     "note": "Neverland · Red chest after examining Yellow Trinity 4 in the Hold. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5886,7 +5886,7 @@
     {
      "id": "treasures.manual-olympus-coliseum-22",
      "name": "Orichalcum — Gates",
-     "note": "Olympus Coliseum · Examine the purple vase behind the pillars to the right of the Vestibule doors; accessible after clearing the Hades Cup. · Check this by hand: the save has no single bit for this one.",
+     "note": "Olympus Coliseum · Examine the purple vase behind the pillars to the right of the Vestibule doors; accessible after clearing the Hades Cup. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -5896,7 +5896,7 @@
     {
      "id": "treasures.manual-olympus-coliseum-23",
      "name": "Olympia — Vestibule",
-     "note": "Olympus Coliseum · Complete the Phil Cup, Pegasus Cup, and Hercules Cup. · Check this by hand: the save has no single bit for this one.",
+     "note": "Olympus Coliseum · Complete the Phil Cup, Pegasus Cup, and Hercules Cup. · Check this with ✎: the save has no single bit for this one.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6196,7 +6196,7 @@
     {
      "id": "missions.traverse-town-1-0",
      "name": "Mission 1.0 — Traverse Town",
-     "note": "Reward: Wheel-G · Obtain a score of 80 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Wheel-G · Obtain a score of 80 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6206,7 +6206,7 @@
     {
      "id": "missions.traverse-town-2-0",
      "name": "Mission 2.0 — Traverse Town",
-     "note": "Reward: Fang-G · Set off from Olympus Coliseum, and collect 30 or more shield blocks. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Fang-G · Set off from Olympus Coliseum, and collect 30 or more shield blocks. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6216,7 +6216,7 @@
     {
      "id": "missions.traverse-town-3-0",
      "name": "Mission 3.0 — Traverse Town",
-     "note": "Reward: Moogles · Set off from Hollow Bastion, and get a 0 score while taking no damage. Use of Shield-G and Shield2-G is prohibited. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Moogles · Set off from Hollow Bastion, and get a 0 score while taking no damage. Use of Shield-G and Shield2-G is prohibited. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6226,7 +6226,7 @@
     {
      "id": "missions.wonderland-1-0",
      "name": "Mission 1.0 — Wonderland",
-     "note": "Reward: Wheel-G · Obtain a score of 120 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Wheel-G · Obtain a score of 120 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6236,7 +6236,7 @@
     {
      "id": "missions.wonderland-2-0",
      "name": "Mission 2.0 — Wonderland",
-     "note": "Reward: Fang-G · Set off for Wonderland while using a Haste-G or Haste2-G block, use Accelerate 5 or more times while taking no damage. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Fang-G · Set off for Wonderland while using a Haste-G or Haste2-G block, use Accelerate 5 or more times while taking no damage. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6246,7 +6246,7 @@
     {
      "id": "missions.wonderland-3-0",
      "name": "Mission 3.0 — Wonderland",
-     "note": "Reward: Valefor · Set off from Traverse Town, and collect 40 or more gummi blocks. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Valefor · Set off from Traverse Town, and collect 40 or more gummi blocks. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6256,7 +6256,7 @@
     {
      "id": "missions.olympus-coliseum-1-0",
      "name": "Mission 1.0 — Olympus Coliseum",
-     "note": "Reward: Fang-G · Obtain a score of 180 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Fang-G · Obtain a score of 180 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6266,7 +6266,7 @@
     {
      "id": "missions.olympus-coliseum-2-0",
      "name": "Mission 2.0 — Olympus Coliseum",
-     "note": "Reward: Horn-G · Set off from Deep Jungle with only Thundara-G as a weapon. Destroy 70 or more enemy ships. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Horn-G · Set off from Deep Jungle with only Thundara-G as a weapon. Destroy 70 or more enemy ships. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6276,7 +6276,7 @@
     {
      "id": "missions.olympus-coliseum-3-0",
      "name": "Mission 3.0 — Olympus Coliseum",
-     "note": "Reward: PuPu · Set off from Traverse Town, and destroy all 140 obstacles. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: PuPu · Set off from Traverse Town, and destroy all 140 obstacles. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6286,7 +6286,7 @@
     {
      "id": "missions.deep-jungle-1-0",
      "name": "Mission 1.0 — Deep Jungle",
-     "note": "Reward: Wheel-G · Obtain a score of 200 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Wheel-G · Obtain a score of 200 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6296,7 +6296,7 @@
     {
      "id": "missions.deep-jungle-2-0",
      "name": "Mission 2.0 — Deep Jungle",
-     "note": "Reward: Fang-G · Set off from Agrabah, and collect 10 or more special blocks. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Fang-G · Set off from Agrabah, and collect 10 or more special blocks. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6306,7 +6306,7 @@
     {
      "id": "missions.deep-jungle-3-0",
      "name": "Mission 3.0 — Deep Jungle",
-     "note": "Reward: Cerberus · Set off from Wonderland with only Thundaga-G as a weapon. Destroy 55 or more enemy ships. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Cerberus · Set off from Wonderland with only Thundaga-G as a weapon. Destroy 55 or more enemy ships. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6316,7 +6316,7 @@
     {
      "id": "missions.agrabah-1-0",
      "name": "Mission 1.0 — Agrabah",
-     "note": "Reward: Wheel-G · Obtain a score of 330 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Wheel-G · Obtain a score of 330 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6326,7 +6326,7 @@
     {
      "id": "missions.agrabah-2-0",
      "name": "Mission 2.0 — Agrabah",
-     "note": "Reward: Horn-G · Set off from Wonderland with only Comet-G as a weapon. Destroy 130 or more enemy ships. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Horn-G · Set off from Wonderland with only Comet-G as a weapon. Destroy 130 or more enemy ships. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6336,7 +6336,7 @@
     {
      "id": "missions.agrabah-3-0",
      "name": "Mission 3.0 — Agrabah",
-     "note": "Reward: Tonberry · Collect 130 or more gummi blocks. Use of Drain-G and Osmose-G is prohibited. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Tonberry · Collect 130 or more gummi blocks. Use of Drain-G and Osmose-G is prohibited. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6346,7 +6346,7 @@
     {
      "id": "missions.atlantica-1-0",
      "name": "Mission 1.0 — Atlantica",
-     "note": "Reward: Wheel-G · Collect 10 or more armor blocks! · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Wheel-G · Collect 10 or more armor blocks! · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6356,7 +6356,7 @@
     {
      "id": "missions.atlantica-2-0",
      "name": "Mission 2.0 — Atlantica",
-     "note": "Reward: Caterpillar-G · Keep all obstacles intact, and obtain a score of 240 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Caterpillar-G · Keep all obstacles intact, and obtain a score of 240 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6366,7 +6366,7 @@
     {
      "id": "missions.atlantica-3-0",
      "name": "Mission 3.0 — Atlantica",
-     "note": "Reward: Pandaemonium · Avoid all items, and obtain a score of 260 or higher · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Pandaemonium · Avoid all items, and obtain a score of 260 or higher · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6376,7 +6376,7 @@
     {
      "id": "missions.halloween-town-1-0",
      "name": "Mission 1.0 — Halloween Town",
-     "note": "Reward: Wheel-G · Collect 20 or more power blocks! · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Wheel-G · Collect 20 or more power blocks! · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6386,7 +6386,7 @@
     {
      "id": "missions.halloween-town-2-0",
      "name": "Mission 2.0 — Halloween Town",
-     "note": "Reward: Caterpillar-G · Destroy 220 or more enemy ships without using the brakes. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Caterpillar-G · Destroy 220 or more enemy ships without using the brakes. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6396,7 +6396,7 @@
     {
      "id": "missions.halloween-town-3-0",
      "name": "Mission 3.0 — Halloween Town",
-     "note": "Reward: Ixion · Set off from Neverland with only Meteor-G as a weapon. Obtain a score of 550 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Ixion · Set off from Neverland with only Meteor-G as a weapon. Obtain a score of 550 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6406,7 +6406,7 @@
     {
      "id": "missions.neverland-1-0",
      "name": "Mission 1.0 — Neverland",
-     "note": "Reward: Rock-G · Set off from Atlantica with only Thunder-G as a weapon. Destroy 150 or more enemy ships. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Rock-G · Set off from Atlantica with only Thunder-G as a weapon. Destroy 150 or more enemy ships. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6416,7 +6416,7 @@
     {
      "id": "missions.neverland-2-0",
      "name": "Mission 2.0 — Neverland",
-     "note": "Reward: Drill-G · Use 100 or more gummi blocks, and set off from Olympus Coliseum. Arrive in Neverland without taking any damage. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Drill-G · Use 100 or more gummi blocks, and set off from Olympus Coliseum. Arrive in Neverland without taking any damage. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6426,7 +6426,7 @@
     {
      "id": "missions.neverland-3-0",
      "name": "Mission 3.0 — Neverland",
-     "note": "Reward: Gilgamesh · Use 10 or fewer gummi blocks, and set off from Olympus Coliseum. Destroy 777 or more obstacles. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Gilgamesh · Use 10 or fewer gummi blocks, and set off from Olympus Coliseum. Destroy 777 or more obstacles. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6436,7 +6436,7 @@
     {
      "id": "missions.hollow-bastion-1-0",
      "name": "Mission 1.0 — Hollow Bastion",
-     "note": "Reward: Rock-G · Set off from Neverland with only Ultima-G as a weapon Destroy 130 or more enemy ships. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Rock-G · Set off from Neverland with only Ultima-G as a weapon Destroy 130 or more enemy ships. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6446,7 +6446,7 @@
     {
      "id": "missions.hollow-bastion-2-0",
      "name": "Mission 2.0 — Hollow Bastion",
-     "note": "Reward: Angel-G · Obtain a score of 1,600 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Angel-G · Obtain a score of 1,600 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6456,7 +6456,7 @@
     {
      "id": "missions.hollow-bastion-3-0",
      "name": "Mission 3.0 — Hollow Bastion",
-     "note": "Reward: Phoenix · Use Haste2-G 10 or more times without taking damage. Use of Shield-G and Shield2-G is prohibited. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Phoenix · Use Haste2-G 10 or more times without taking damage. Use of Shield-G and Shield2-G is prohibited. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6466,7 +6466,7 @@
     {
      "id": "missions.end-of-the-world-1-0",
      "name": "Mission 1.0 — End of the World",
-     "note": "Reward: Shoes-G · Use 2 or fewer gummi blocks, and arrive without taking any damage or using the brakes. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Shoes-G · Use 2 or fewer gummi blocks, and arrive without taking any damage or using the brakes. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6476,7 +6476,7 @@
     {
      "id": "missions.end-of-the-world-2-0",
      "name": "Mission 2.0 — End of the World",
-     "note": "Reward: Dark-G · Use 5 or fewer gummi blocks, and obtain a score of 350 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Dark-G · Use 5 or fewer gummi blocks, and obtain a score of 350 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -6486,7 +6486,7 @@
     {
      "id": "missions.end-of-the-world-3-0",
      "name": "Mission 3.0 — End of the World",
-     "note": "Reward: Eden · Obtain a score of 600 or higher. · Check this by hand: the save does not record a clear per mission.",
+     "note": "Reward: Eden · Obtain a score of 600 or higher. · Check this with ✎: the save does not record a clear per mission.",
      "target": 1,
      "manual": true,
      "check": {
@@ -8940,16 +8940,6 @@
    "id": "achievements",
    "title": "Achievements",
    "items": [
-    {
-     "id": "achievements.manual-kingdom-hearts-master",
-     "name": "KINGDOM HEARTS Master",
-     "note": "Platinum · Obtain all trophies. (PS3/PS4 only) · Check this by hand: the save and Steam have no mark for this trophy.",
-     "target": 1,
-     "manual": true,
-     "check": {
-      "type": "manual"
-     }
-    },
     {
      "id": "achievements.proud-player-1",
      "name": "Proud Player 1",

@@ -32,20 +32,20 @@ The Kingdom Hearts Final Mix list covers:
 - Keyblades, Staves, Shields, Magic and Summons
 - Gummi Ship Blueprints and Missions
 - Synthesis Recipes and Mini Games
-- All the trophies
+- All trophies with a Steam equivalent
 
 The Re:Chain of Memories list covers Sora's sleights, the card index and the
 characters of both stories, the mini-games and the trophies. All of them come
 from the save file, except the trophies, which come from Steam. One save slot
 holds one story (Sora or Riku), so the rows of the other story show `—` until
-you pick a slot of that story. One PlayStation trophy has no Steam entry, so
-you tick that one row by hand.
+you pick a slot of that story. PlayStation-only trophies with no Steam
+equivalent are left out.
 
 ## How the progress is read
 
 Most rows come from the save file itself. A few things are not written in the
-save, so the plugin reads them from Steam's trophy data, or you tick them by
-hand. A row that you must check yourself shows `by hand` and a small pen mark.
+save, so the plugin reads them from Steam's trophy data, or you tick them with
+✎. A row that you must check yourself shows `✎`.
 Press A on it to tick it, and press A again to clear it.
 
 ## The files

@@ -35,8 +35,12 @@ The Kingdom Hearts Final Mix list covers:
 - All the trophies
 
 The Re:Chain of Memories list covers Sora's sleights, the card index and the
-characters of both stories, the mini-games and the trophies. Its save file is
-not read yet, so you tick those rows by hand. The trophies come from Steam.
+characters of both stories, the mini-games and the trophies. The card index,
+characters and mini-games come from the save file. One save slot holds one
+story (Sora or Riku), so the rows of the other story show `—` until you pick a
+slot of that story. The sleights are stored in the save too, but in an order
+that is not matched to the rows yet, so you tick those by hand. The trophies
+come from Steam.
 
 ## How the progress is read
 

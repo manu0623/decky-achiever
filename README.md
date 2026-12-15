@@ -46,9 +46,9 @@ The Kingdom Hearts II Final Mix list covers Secret Ansem Reports,
 Characters, the Heartless and Nobodies, Treasures, Puzzles, Missions,
 Minigames, Limits, Synthesis Recipes, Lists and Materials, Mushroom XIII,
 Underworld Cups, Gummi Ship Missions and Blueprints, and all trophies with a
-Steam equivalent. Characters, Missions and Gummi Ship rows are ticked with
-`✎`; the other rows come from the save file, except the trophies, which come
-from Steam.
+Steam equivalent. Some Characters, Missions and Gummi Ship rows have no proven
+save field and are ticked with `✎`; the other rows come from the save file,
+except the trophies, which come from Steam.
 
 ## How the progress is read
 

@@ -533,9 +533,11 @@
      "note": "Other · Defeat Vexen's Absent Silhoutte in Agrabah.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 0
+     }
     },
     {
      "id": "characters.lexaeus",
@@ -543,9 +545,11 @@
      "note": "Other · Defeat Lexaeus's Absent Silhoutte in Twitlight Town.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 1
+     }
     },
     {
      "id": "characters.zexion",
@@ -553,9 +557,11 @@
      "note": "Other · Defeat Zexion's Absent Silhoutte in Olympus Coliseum.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 2
+     }
     },
     {
      "id": "characters.organization-xiii-4",
@@ -633,9 +639,11 @@
      "note": "Other · Defeat Marluxia's Absent Silhoutte in Beast's Castle.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 3
+     }
     },
     {
      "id": "characters.larxene",
@@ -643,9 +651,11 @@
      "note": "Other · Defeat Larxene's Absent Silhoutte in Port Royal.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 4
+     }
     },
     {
      "id": "characters.roxas",
@@ -663,9 +673,11 @@
      "note": "Other · Defeat Lingering Will in Disney Castle.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 6
+     }
     },
     {
      "id": "characters.sora-3",
@@ -783,9 +795,10 @@
      "note": "Twilight Town · Defeat Setzer at Struggle in Twilight Town (to fight him, you must defeat Hayner 10 times).",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "value",
+      "field": "struggle",
+      "index": 3
+     }
     },
     {
      "id": "characters.vivi",
@@ -3593,24 +3606,10 @@
      "id": "bestiary.no-13",
      "name": "No. 13",
      "note": "Heartless · Radiant Garden",
-     "target": 12,
+     "target": 1,
      "check": {
       "type": "inventory",
-      "field": "mushroom_done",
-      "indices": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       8,
-       9,
-       10,
-       11
-      ]
+      "index": 281
      }
     },
     {
@@ -9103,9 +9102,11 @@
      "note": "Twilight Town · Sandlot · Inspect the Absent Silhouette.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 1
+     }
     },
     {
      "id": "missions.mail-delivery",
@@ -9113,9 +9114,10 @@
      "note": "Twilight Town · Market Street: Station Heights · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 14
+     }
     },
     {
      "id": "missions.mail-delivery-2",
@@ -9123,9 +9125,10 @@
      "note": "Twilight Town · Market Street: Station Heights · Complete within 14 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 14
+     }
     },
     {
      "id": "missions.cargo-climb",
@@ -9133,9 +9136,10 @@
      "note": "Twilight Town · Market Street: Station Heights · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 12
+     }
     },
     {
      "id": "missions.cargo-climb-2",
@@ -9143,9 +9147,10 @@
      "note": "Twilight Town · Market Street: Station Heights · Complete within 15 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 12
+     }
     },
     {
      "id": "missions.grandstander",
@@ -9153,9 +9158,10 @@
      "note": "Twilight Town · Market Street: Station Heights · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 15
+     }
     },
     {
      "id": "missions.grandstander-2",
@@ -9163,9 +9169,10 @@
      "note": "Twilight Town · Market Street: Station Heights · Complete with 100 points or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 15
+     }
     },
     {
      "id": "missions.poster-duty",
@@ -9173,9 +9180,10 @@
      "note": "Twilight Town · Market Street: Tram Common · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 11
+     }
     },
     {
      "id": "missions.poster-duty-2",
@@ -9183,9 +9191,10 @@
      "note": "Twilight Town · Market Street: Tram Common · Complete within 30 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 11
+     }
     },
     {
      "id": "missions.bumble-buster",
@@ -9193,9 +9202,10 @@
      "note": "Twilight Town · Market Street: Tram Common · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 13
+     }
     },
     {
      "id": "missions.bumble-buster-2",
@@ -9203,9 +9213,10 @@
      "note": "Twilight Town · Market Street: Tram Common · Complete within 10 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 13
+     }
     },
     {
      "id": "missions.junk-sweep",
@@ -9213,9 +9224,10 @@
      "note": "Twilight Town · Market Street: Tram Common · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 16
+     }
     },
     {
      "id": "missions.junk-sweep-2",
@@ -9233,9 +9245,10 @@
      "note": "Twilight Town · Sandlot · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "value",
+      "field": "struggle",
+      "index": 0
+     }
     },
     {
      "id": "missions.the-struggle-hayner-2",
@@ -9253,9 +9266,10 @@
      "note": "Twilight Town · Sandlot · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "value",
+      "field": "struggle",
+      "index": 3
+     }
     },
     {
      "id": "missions.the-struggle-setzer-2",
@@ -9273,9 +9287,10 @@
      "note": "Twilight Town · Sandlot · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "value",
+      "field": "struggle",
+      "index": 6
+     }
     },
     {
      "id": "missions.the-struggle-seifer-2",
@@ -9293,9 +9308,10 @@
      "note": "Twilight Town · Market Street: Station Heights · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 24
+     }
     },
     {
      "id": "missions.sb-street-rave-2",
@@ -9303,9 +9319,10 @@
      "note": "Twilight Town · Market Street: Station Heights · Finish with 1,000 or more points.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 24
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-7",
@@ -9313,9 +9330,10 @@
      "note": "Twilight Town · Tunnelway · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 34
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-7-2",
@@ -9323,9 +9341,10 @@
      "note": "Twilight Town · Tunnelway · Complete within 10 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 6
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-8",
@@ -9333,9 +9352,10 @@
      "note": "Twilight Town · The Tower · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 35
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-8-2",
@@ -9343,9 +9363,10 @@
      "note": "Twilight Town · The Tower · Complete with a score of 85 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 7
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-12",
@@ -9353,9 +9374,10 @@
      "note": "Twilight Town · The Old Mansion · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 39
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-12-2",
@@ -9363,9 +9385,10 @@
      "note": "Twilight Town · The Old Mansion · Complete with a score of 40 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 11
+     }
     },
     {
      "id": "missions.event-quest-2",
@@ -9373,9 +9396,9 @@
      "note": "Hollow Bastion · Postern · Meet the three girls again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "inventory",
+      "index": 260
+     }
     },
     {
      "id": "missions.event-quest-3",
@@ -9383,9 +9406,9 @@
      "note": "Hollow Bastion · Dark Depths · Meet Sephiroth again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "inventory",
+      "index": 270
+     }
     },
     {
      "id": "missions.sb-freestyle",
@@ -9393,9 +9416,10 @@
      "note": "Hollow Bastion · Marketplace · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 22
+     }
     },
     {
      "id": "missions.sb-freestyle-2",
@@ -9403,9 +9427,10 @@
      "note": "Hollow Bastion · Marketplace · Finish with 200 or more points.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 22
+     }
     },
     {
      "id": "missions.cavern-of-remembrance",
@@ -9563,9 +9588,10 @@
      "note": "Hollow Bastion · Castle Gate · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 36
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-9-2",
@@ -9573,9 +9599,10 @@
      "note": "Hollow Bastion · Castle Gate · Complete with a score of 75 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 8
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-13",
@@ -9583,9 +9610,9 @@
      "note": "Hollow Bastion · The Great Maw · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "inventory",
+      "index": 281
+     }
     },
     {
      "id": "missions.event-quest-4",
@@ -9593,9 +9620,11 @@
      "note": "Beast's Castle · Beast's Room · Inspect the Absent Silhouette.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 3
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-3",
@@ -9603,9 +9632,10 @@
      "note": "Beast's Castle · Bridge · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 30
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-3-2",
@@ -9613,9 +9643,10 @@
      "note": "Beast's Castle · Bridge · Complete with a score of 450 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 2
+     }
     },
     {
      "id": "missions.event-quest-5",
@@ -9623,9 +9654,11 @@
      "note": "Olympus Coliseum · Cave of the Dead: Inner Chamber · Inspect the Absent Silhouette.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 2
+     }
     },
     {
      "id": "missions.phil-s-training",
@@ -9633,9 +9666,11 @@
      "note": "Olympus Coliseum · Olympus Coliseum · Try Practice Mode.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 7,
+      "bit": 1
+     }
     },
     {
      "id": "missions.phil-s-training-2",
@@ -9643,9 +9678,10 @@
      "note": "Olympus Coliseum · Olympus Coliseum · Try Maniac Mode.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 8
+     }
     },
     {
      "id": "missions.phil-s-training-3",
@@ -9653,9 +9689,10 @@
      "note": "Olympus Coliseum · Olympus Coliseum · Complete with a score of 1,000 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 8
+     }
     },
     {
      "id": "missions.the-underdrome-pain-and-panic",
@@ -9663,9 +9700,10 @@
      "note": "Olympus Coliseum · Underworld Entrance · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 0
+     }
     },
     {
      "id": "missions.the-underdrome-pain-and-panic-2",
@@ -9683,9 +9721,10 @@
      "note": "Olympus Coliseum · Underworld Entrance · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 1
+     }
     },
     {
      "id": "missions.the-underdrome-cerberus-2",
@@ -9703,9 +9742,10 @@
      "note": "Olympus Coliseum · Underworld Entrance · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 2
+     }
     },
     {
      "id": "missions.the-underdrome-titan-2",
@@ -9723,9 +9763,10 @@
      "note": "Olympus Coliseum · Underworld Entrance · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 3
+     }
     },
     {
      "id": "missions.the-underdrome-goddess-of-fate-2",
@@ -9743,9 +9784,10 @@
      "note": "Olympus Coliseum · Hades' Chamber · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 4
+     }
     },
     {
      "id": "missions.the-paradox-battles-pain-and-panic-2",
@@ -9763,9 +9805,10 @@
      "note": "Olympus Coliseum · Hades' Chamber · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 5
+     }
     },
     {
      "id": "missions.the-paradox-battles-cerberus-2",
@@ -9783,9 +9826,10 @@
      "note": "Olympus Coliseum · Hades' Chamber · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 6
+     }
     },
     {
      "id": "missions.the-paradox-battles-titan-2",
@@ -9803,9 +9847,10 @@
      "note": "Olympus Coliseum · Hades' Chamber · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 7
+     }
     },
     {
      "id": "missions.the-paradox-battles-hades-2",
@@ -9823,9 +9868,10 @@
      "note": "Olympus Coliseum · Underworld Caverns: Atrium · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 33
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-6-2",
@@ -9833,9 +9879,10 @@
      "note": "Olympus Coliseum · Underworld Caverns: Atrium · Complete within 45 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 5
+     }
     },
     {
      "id": "missions.event-quest-6",
@@ -9853,9 +9900,11 @@
      "note": "Agrabah · Peddler's Shop · Inspect the Absent Silhouette.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 0
+     }
     },
     {
      "id": "missions.magic-carpet",
@@ -9863,9 +9912,10 @@
      "note": "Agrabah · Ruined Chamber · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 27
+     }
     },
     {
      "id": "missions.magic-carpet-2",
@@ -9873,9 +9923,10 @@
      "note": "Agrabah · Ruined Chamber · Finish with a score of 65 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 27
+     }
     },
     {
      "id": "missions.sb-sand-glider",
@@ -9883,9 +9934,10 @@
      "note": "Agrabah · Peddler's Shop · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 20
+     }
     },
     {
      "id": "missions.sb-sand-glider-2",
@@ -9893,9 +9945,10 @@
      "note": "Agrabah · Peddler's Shop · Finish with 10 or more points.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 20
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-5",
@@ -9903,9 +9956,10 @@
      "note": "Agrabah · Cave of Wonders: Treasure Room · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 32
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-5-2",
@@ -9913,9 +9967,10 @@
      "note": "Agrabah · Cave of Wonders: Treasure Room · Complete within 10 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 4
+     }
     },
     {
      "id": "missions.a-blustery-rescue",
@@ -9923,9 +9978,10 @@
      "note": "100 Acre Wood · Piglet's House · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 17
+     }
     },
     {
      "id": "missions.a-blustery-rescue-2",
@@ -9933,9 +9989,10 @@
      "note": "100 Acre Wood · Piglet's House · Finish with a score of 18,000 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 17
+     }
     },
     {
      "id": "missions.hunny-slider",
@@ -9943,9 +10000,10 @@
      "note": "100 Acre Wood · Rabbit's House · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 18
+     }
     },
     {
      "id": "missions.hunny-slider-2",
@@ -9953,9 +10011,10 @@
      "note": "100 Acre Wood · Rabbit's House · Finish with a score of 8,000 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 18
+     }
     },
     {
      "id": "missions.balloon-bounce",
@@ -9963,9 +10022,10 @@
      "note": "100 Acre Wood · Kanga's House · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 19
+     }
     },
     {
      "id": "missions.balloon-bounce-2",
@@ -9973,9 +10033,10 @@
      "note": "100 Acre Wood · Kanga's House · Finish with a score of 2,000 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 19
+     }
     },
     {
      "id": "missions.the-expotition",
@@ -9983,9 +10044,10 @@
      "note": "100 Acre Wood · Spooky Cave · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 26
+     }
     },
     {
      "id": "missions.the-expotition-2",
@@ -9993,9 +10055,10 @@
      "note": "100 Acre Wood · Spooky Cave · Finish within 90 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 26
+     }
     },
     {
      "id": "missions.the-hunny-pot",
@@ -10003,9 +10066,10 @@
      "note": "100 Acre Wood · Starry Hill · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 25
+     }
     },
     {
      "id": "missions.the-hunny-pot-2",
@@ -10013,9 +10077,10 @@
      "note": "100 Acre Wood · Starry Hill · Finish with a score of 8,000 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 25
+     }
     },
     {
      "id": "missions.a-musical-challenge",
@@ -10073,9 +10138,10 @@
      "note": "Halloween Town · Shipping and Receiving · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 9
+     }
     },
     {
      "id": "missions.gift-wrapping-2",
@@ -10083,9 +10149,10 @@
      "note": "Halloween Town · Shipping and Receiving · Finish with a score of 150 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 9
+     }
     },
     {
      "id": "missions.sb-workshop-rave",
@@ -10093,9 +10160,10 @@
      "note": "Halloween Town · Yuletide Hill · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 23
+     }
     },
     {
      "id": "missions.sb-workshop-rave-2",
@@ -10103,9 +10171,10 @@
      "note": "Halloween Town · Yuletide Hill · Finish with 1,000 or more points.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 23
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-2",
@@ -10113,9 +10182,10 @@
      "note": "Halloween Town · Christmas Tree Plaza · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 29
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-2-2",
@@ -10123,9 +10193,10 @@
      "note": "Halloween Town · Christmas Tree Plaza · Complete with a score of 80 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 1
+     }
     },
     {
      "id": "missions.event-quest-8",
@@ -10133,9 +10204,11 @@
      "note": "Port Royal · Isla de Muerta: Rock Face · Inspect the Absent Silhouette.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "bits",
+      "field": "bonus_flags",
+      "byte": 8,
+      "bit": 4
+     }
     },
     {
      "id": "missions.sb-time-attack",
@@ -10143,9 +10216,10 @@
      "note": "Port Royal · Rampart · Give it a try.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 21
+     }
     },
     {
      "id": "missions.sb-time-attack-2",
@@ -10153,9 +10227,10 @@
      "note": "Port Royal · Rampart · Finish within 40 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 21
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-10",
@@ -10163,9 +10238,10 @@
      "note": "Port Royal · Isla de Muerta: Midnight Nook · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 37
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-10-2",
@@ -10173,9 +10249,10 @@
      "note": "Port Royal · Isla de Muerta: Midnight Nook · Complete within 55 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 9
+     }
     },
     {
      "id": "missions.light-cycle",
@@ -10183,9 +10260,10 @@
      "note": "Space Paranoids · Pit Cell · Try again.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 10
+     }
     },
     {
      "id": "missions.light-cycle-2",
@@ -10193,9 +10271,10 @@
      "note": "Space Paranoids · Pit Cell · Finish with 30 or more points.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_goals",
+      "index": 10
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-4",
@@ -10203,9 +10282,10 @@
      "note": "The Land of Dragons · Palace Gate · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 31
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-4-2",
@@ -10213,9 +10293,10 @@
      "note": "The Land of Dragons · Palace Gate · Complete with a score of 85 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 3
+     }
     },
     {
      "id": "missions.event-quest-9",
@@ -10233,9 +10314,10 @@
      "note": "Timeless River · Waterway · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 38
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-11-2",
@@ -10243,9 +10325,10 @@
      "note": "Timeless River · Waterway · Complete within 19 seconds.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 10
+     }
     },
     {
      "id": "missions.event-quest-10",
@@ -10263,9 +10346,10 @@
      "note": "The World That Never Was · Memory's Skyscraper · Challenge to a duel.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "minigame_done",
+      "index": 28
+     }
     },
     {
      "id": "missions.mushroom-xiii-no-1-2",
@@ -10273,9 +10357,10 @@
      "note": "The World That Never Was · Memory's Skyscraper · Complete with a score of 70 or more.",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "mushroom_done",
+      "index": 0
+     }
     }
    ]
   },
@@ -13840,9 +13925,10 @@
      "note": "Fly a Gummi Ship with 50 or more speed! · EX: Caterpillar/G / Rank S: Patterned Skins A / Rank A: Neon Orb/G / Rank B: Mini-Propeller/G / Rank C: Fira/G / Rank D: Thundara/G / Rank E: Laser Upgrade",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 0
+     }
     },
     {
      "id": "gummi-missions.asteroid-sweep-2",
@@ -13850,9 +13936,10 @@
      "note": "Fly a Gummi Ship with 100 or more power! · EX: Shuriken/G / Rank S: Highwind α Model / Rank A: Propeller/G / Rank B: Large Shield/G / Rank C: Fira/G / Rank D: Saw/G / Rank E: Gravira/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 1
+     }
     },
     {
      "id": "gummi-missions.asteroid-sweep-3",
@@ -13860,9 +13947,10 @@
      "note": "Fly a Gummi Ship with 250 or more power! · EX: Figure/G Set / Rank S: Flat Helm/G / Rank A: Hurricane/G / Rank B: Thruster/G / Rank C: Radar/G / Rank D: Gugnir/G / Rank E: Masamune/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 2
+     }
     },
     {
      "id": "gummi-missions.stardust-sweep-1",
@@ -13870,9 +13958,10 @@
      "note": "Fly a Gummi Ship set with 12 or more Wing Gummies! · EX: Flag/G / Rank S: Patterned Skins B / Rank A: Rotor/G / Rank B: Shield/G / Rank C: Solid Helm/G / Rank D: Blizzara/G / Rank E: Cannon Upgrade",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 3
+     }
     },
     {
      "id": "gummi-missions.stardust-sweep-2",
@@ -13880,9 +13969,10 @@
      "note": "Fly a Gummi Ship with only Projectile Gummies as Weapon Gummies! · EX: Boomerang/G / Rank S: PuPu Model / Rank A: Thruster/G / Rank B: Parabola/G / Rank C: Blizzara/G / Rank D: Radar/G / Rank E: Orichalcum/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 4
+     }
     },
     {
      "id": "gummi-missions.stardust-sweep-3",
@@ -13890,9 +13980,10 @@
      "note": "Fly a Gummi Ship set with 20 or more Projectile Gummies! · EX: Strike/G / Rank S: Bubble Helm/G / Rank A: Sonic Turbo/G / Rank B: Booster/G / Rank C: Drill/G / Rank D: Antenna/G / Rank E: Comet/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 5
+     }
     },
     {
      "id": "gummi-missions.phantom-storm-1",
@@ -13900,9 +13991,10 @@
      "note": "Fly a Highwind model from the sample blueprints! · EX: Mast/G / Rank S: Realistic Skins / Rank A: Hurricane/G / Rank B: Flat Helm/G / Rank C: Cannon Upgrade / Rank D: Gravira/G / Rank E: Auto-Life",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 6
+     }
     },
     {
      "id": "gummi-missions.phantom-storm-2",
@@ -13910,9 +14002,10 @@
      "note": "Fly a Gummi Ship with 50 or less HP! · EX: Strike/G / Rank S: Tonberry Model / Rank A: Storm/G / Rank B: Sonic Turbo/G / Rank C: Radar/G / Rank D: Gungnir/G / Rank E: Thundara/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 7
+     }
     },
     {
      "id": "gummi-missions.phantom-storm-3",
@@ -13920,9 +14013,10 @@
      "note": "Fly a Gummi Ship and Teeny Ship with a combination of 20 or less HP! · EX: Caterpillar/G / Rank S: Drill/G / Rank A: Storm/G / Rank B: Large Rotor/G / Rank C: Bridge/G / Rank D: Blizzara/G / Rank E: Thundaga/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 8
+     }
     },
     {
      "id": "gummi-missions.splash-island-1",
@@ -13930,9 +14024,10 @@
      "note": "Fly a Gummi Ship set with the Formation Change Ability! · EX: Flag/G / Rank S: Decal Skins / Rank A: Neon Bar/G / Rank B: Screw Propeller/G / Rank C: Bridge/G / Rank D: AP Limit Upgrade / Rank E: Heal Upgrade",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 9
+     }
     },
     {
      "id": "gummi-missions.splash-island-2",
@@ -13940,9 +14035,10 @@
      "note": "Fly an Invincible model from the sample blueprints! · EX: Boomerang/G / Rank S: Moogle Model / Rank A: Storm/G / Rank B: Round Light/G / Rank C: Antenna/G / Rank D: Laser Upgrade / Rank E: Thundaga/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 10
+     }
     },
     {
      "id": "gummi-missions.splash-island-3",
@@ -13950,9 +14046,10 @@
      "note": "Fly a Gummi Ship with no Weapon Gummies! · EX: Mast/G / Rank S: Solid Helm/G / Rank A: Storm/G / Rank B: Screw Propeller/G / Rank C: Firaga/G / Rank D: Blizzaga/G / Rank E: Meteor/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 11
+     }
     },
     {
      "id": "gummi-missions.floating-island-1",
@@ -13960,9 +14057,10 @@
      "note": "Fly a special model Ship! · EX: Moon Ring/G / Rank S: Variety Skins A / Rank A: Propeller/G / Rank B: Shell/G / Rank C: Sphere Helm/G / Rank D: Orichalcum/G / Rank E: Active Formation",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 12
+     }
     },
     {
      "id": "gummi-missions.floating-island-2",
@@ -13970,9 +14068,10 @@
      "note": "Fly a Gummi Ship with 4 or more Lock-on Gummies! · EX: Caterpillar/G / Rank S: Mandragora Model / Rank A: Large Rotor/G / Rank B: Cost Converter / Rank C: Excalibur/G / Rank D: Firaga/G / Rank E: Graviga/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 13
+     }
     },
     {
      "id": "gummi-missions.floating-island-3",
@@ -13980,9 +14079,10 @@
      "note": "Fly without any Teeny Ships! · EX: Figure/G / Rank S: Sphere Helm/G / Rank A: Square Light/G / Rank B: Mini-Propeller/G / Rank C: Saw/G / Rank D: Firaga/G / Rank E: Ultima/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 14
+     }
     },
     {
      "id": "gummi-missions.ancient-highway-1",
@@ -13990,9 +14090,10 @@
      "note": "Fly a Gummi Ship set with 8 or more Wheel Gummies! · EX: Figure/G / Rank S: Variety Skins B / Rank A: Cyclone/G / Rank B: Wheel/G / Rank C: Slash Upgrade / Rank D: Firaga/G / Rank E: Auto-Regen",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 15
+     }
     },
     {
      "id": "gummi-missions.ancient-highway-2",
@@ -14000,9 +14101,10 @@
      "note": "Fly a Gummi Ship set with 8 or more Abilities! · EX: Caterpillar/G / Rank S: Chocobo Model / Rank A: Angel/G / Rank B: Shell/G / Rank C: AP Limit Upgrade / Rank D: Fira/G / Rank E: Ultima/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 16
+     }
     },
     {
      "id": "gummi-missions.ancient-highway-3",
@@ -14010,9 +14112,10 @@
      "note": "Fly a Gummi Ship and Teeny Ship with a combination of 80 or more speed! · EX: Boomerang/G / Rank S: Saw/G / Rank A: Neon Orb/G / Rank B: Wheel/G / Rank C: Sphere Helm/G / Rank D: Gravira/G / Rank E: Infinity/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 17
+     }
     },
     {
      "id": "gummi-missions.broken-highway-1",
@@ -14020,9 +14123,10 @@
      "note": "Fly a Gummi Ship set with 6 or more Shield Gummies! · EX: Caterpillar/G / Rank S: Neon Skins A / Rank A: Typhoon/G / Rank B: Booster/G / Rank C: Large Shield/G / Rank D: Blizzaga/G / Rank E: Medal Converter",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 18
+     }
     },
     {
      "id": "gummi-missions.broken-highway-2",
@@ -14030,9 +14134,10 @@
      "note": "Fly a Gummi Ship set with 2 or more Slash Gummies! · EX: Figure/G / Rank S: Cactuar Model / Rank A: Darkness/G / Rank B: Wheel/G / Rank C: Big Bridge/G / Rank D: Blizzara/G / Rank E: Masamune/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 19
+     }
     },
     {
      "id": "gummi-missions.broken-highway-3",
@@ -14040,9 +14145,10 @@
      "note": "Fly a Gummi Ship set with 4 or more Slash Gummies! · EX: Strike/G / Rank S: Gungnir/G / Rank A: Neon Bar/G / Rank B: Wheel/G / Rank C: Solid Helm/G / Rank D: Thundara/G / Rank E: Excalibur/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 20
+     }
     },
     {
      "id": "gummi-missions.sunlight-storm-1",
@@ -14050,9 +14156,10 @@
      "note": "Fly alongside a Teeny Ship set with 4 or more Impact Gummies! · EX: Figure/G Set / Rank S: Neon Skins B / Rank A: Sonic Turbo/G / Rank B: Large Shell/G / Rank C: Thundaga/G / Rank D: AP Limit Upgrade / Rank E: Draw",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 21
+     }
     },
     {
      "id": "gummi-missions.sunlight-storm-2",
@@ -14060,9 +14167,10 @@
      "note": "Fly a Falcon Model from the sample blueprints! · EX: Shuriken/G / Rank S: Cait Sith Model / Rank A: Neon Orb/G / Rank B: Drill/G / Rank C: Parabola/G / Rank D: Slash Upgrade / Rank E: Infinity/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 22
+     }
     },
     {
      "id": "gummi-missions.sunlight-storm-3",
@@ -14070,9 +14178,10 @@
      "note": "Fly a Gummi Ship with a cost of 400 or less! · EX: Strike/G / Rank S: Bridge/G / Rank A: Cyclone/G / Rank B: Typhoon/G / Rank C: Orichalcum/G / Rank D: Comet/G / Rank E: Graviga/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 23
+     }
     },
     {
      "id": "gummi-missions.assault-of-the-dreadnought-1",
@@ -14080,9 +14189,10 @@
      "note": "Fly a Gummi Ship set with 2 or more Ultima Gummies! · EX: Shuriken/G / Rank S: Mushroom Model / Rank A: Vortex/G / Rank B: Big Bridge/G / Rank C: Excalibur/G / Rank D: Meteor/G / Rank E: Cost Converter",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 24
+     }
     },
     {
      "id": "gummi-missions.assault-of-the-dreadnought-2",
@@ -14090,9 +14200,10 @@
      "note": "Fly a Gummi Ship with dimensions of 3 x 3 x 3 or smaller! · EX: Caterpillar/G / Rank S: Fenrir Model / Rank A: Square Light/G / Rank B: Vortex/G / Rank C: Large Shell/G / Rank D: Auto-Regen / Rank E: Drain/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 25
+     }
     },
     {
      "id": "gummi-missions.assault-of-the-dreadnought-3",
@@ -14100,9 +14211,10 @@
      "note": "Fly a Gummi Ship set with a Drain Gummi! · EX: Bomb/G / Rank S: Big Bridge/G / Rank A: Darkness/G / Rank B: Angel/G / Rank C: Meteor/G / Rank D: Graviga/G / Rank E: Firaga/G",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_missions",
+      "index": 26
+     }
     }
    ]
   },
@@ -14396,9 +14508,10 @@
      "note": "Achieve Rank S in Mission 2 of Asteroid Sweep",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 1
+     }
     },
     {
      "id": "blueprints.pupu",
@@ -14406,9 +14519,10 @@
      "note": "Achieve Rank S in Mission 2 of Stardust Sweep",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 4
+     }
     },
     {
      "id": "blueprints.tonberry",
@@ -14416,9 +14530,10 @@
      "note": "Achieve Rank S in Mission 2 of Phantom Storm",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 7
+     }
     },
     {
      "id": "blueprints.moogle",
@@ -14426,9 +14541,10 @@
      "note": "Achieve Rank S in Mission 2 of Splash Island",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 10
+     }
     },
     {
      "id": "blueprints.mandragora",
@@ -14436,9 +14552,10 @@
      "note": "Achieve Rank S in Mission 2 of Floating Island",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 13
+     }
     },
     {
      "id": "blueprints.chocobo",
@@ -14446,9 +14563,10 @@
      "note": "Achieve Rank S in Mission 2 of Ancient Highway",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 16
+     }
     },
     {
      "id": "blueprints.cactuar",
@@ -14456,9 +14574,10 @@
      "note": "Achieve Rank S in Mission 2 of Broken Highway",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 19
+     }
     },
     {
      "id": "blueprints.cait-sith",
@@ -14466,9 +14585,10 @@
      "note": "Achieve Rank S in Mission 2 of Sunlight Storm",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 22
+     }
     },
     {
      "id": "blueprints.mushroom",
@@ -14476,9 +14596,10 @@
      "note": "Achieve Rank S in Mission 1 of Assault of the Dreadnought",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 24
+     }
     },
     {
      "id": "blueprints.fenrir",
@@ -14486,9 +14607,10 @@
      "note": "Achieve Rank S in Mission 2 of Assault of the Dreadnought",
      "target": 1,
      "check": {
-      "type": "manual"
-     },
-     "manual": true
+      "type": "flag",
+      "field": "gummi_s_rank",
+      "index": 25
+     }
     },
     {
      "id": "blueprints.kingdom-model",
@@ -14652,24 +14774,10 @@
      "id": "mushroom-xiii.mushroom-xiii",
      "name": "Mushroom XIII",
      "note": "Hollow Bastion · Great Maw · Find it after completing the other mushrooms",
-     "target": 12,
+     "target": 1,
      "check": {
       "type": "inventory",
-      "field": "mushroom_done",
-      "indices": [
-       0,
-       1,
-       2,
-       3,
-       4,
-       5,
-       6,
-       7,
-       8,
-       9,
-       10,
-       11
-      ]
+      "index": 281
      }
     }
    ]

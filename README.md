@@ -1,21 +1,21 @@
-# Checklist lists
+# Achiever checklist lists
 
-This repository holds the checklist lists for the **Checklist** plugin for Decky
-Loader on the Steam Deck.
+This repository holds the checklist lists for **Achiever**, a Decky Loader
+plugin for the Steam Deck.
 
 The lists are not tied to one game. Every Steam game can have its own list file,
-and the plugin shows the list of the game you are playing. Right now this
+and Achiever shows the list of the game you are playing. Right now this
 repository has four lists: Kingdom Hearts Final Mix, Kingdom Hearts
 Re:Chain of Memories, Kingdom Hearts II Final Mix and Kingdom Hearts Birth
 by Sleep Final Mix. More games can be added.
 
-## What the plugin does
+## What the Checklist tab does
 
-Checklist is a helper for completionists. It puts a checklist in the Steam menu
-of the game you are playing, so you can see what is still missing without
-leaving the game.
+The Checklist tab in Achiever is a helper for completionists. It puts a
+checklist in the Steam menu of the game you are playing, so you can see what is
+still missing without leaving the game.
 
-The plugin reads your save file and ticks the rows for you. You do not have to
+Achiever reads your save file and ticks the rows for you. You do not have to
 remember what you already did. Open the menu, look at the list, and see what is
 left.
 
@@ -65,20 +65,20 @@ Rows for another character show `—` until you pick a slot of that character.
 ## How the progress is read
 
 Most rows come from the save file itself. A few things are not written in the
-save, so the plugin reads them from Steam's trophy data, or you tick them with
+save, so Achiever reads them from Steam's trophy data, or you tick them with
 ✎. A row that you must check yourself shows `✎`.
 Press A on it to tick it, and press A again to clear it.
 
 ## The files
 
-- `index.json` tells the plugin which games have a list.
+- `index.json` tells Achiever which games have a list.
 - `games/` holds one file per game, named after the game, for example
   `games/kh1fm.json`. The folder keeps the top of the repository small when
   many games are added.
 
-The plugin downloads these files when you press **Download lists** in the
-panel. If the download fails, the plugin keeps the copy that came with it, so
-the checklist always works.
+Achiever downloads these files when you press **Update game checklists** in the
+Checklist tab. If the download fails, Achiever keeps the copy that came with
+it, so the checklist always works.
 
 ## Adding a game
 
@@ -91,4 +91,4 @@ Add one entry to `index.json`:
 
 Then add the list file next to it. A list file has a `save` pattern and a
 `sections` array, and every item has a `check` that says where to look in the
-save. The plugin repository explains the format in its own README.
+save. The Achiever plugin README explains the format.

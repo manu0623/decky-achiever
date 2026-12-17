@@ -28,6 +28,13 @@
    "title": "Kingdom Hearts Birth by Sleep Final Mix",
    "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
    "file": "games/khbbsfm.json"
+  },
+  {
+   "id": "acmirage",
+   "appid": 3035570,
+   "title": "Assassin's Creed Mirage",
+   "collection": "Assassin's Creed",
+   "file": "games/acmirage.json"
   }
  ]
 }

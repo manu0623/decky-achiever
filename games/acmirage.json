@@ -1,0 +1,1401 @@
+{
+ "schema": 2,
+ "id": "acmirage",
+ "title": "Assassin's Creed Mirage",
+ "collection": "Assassin's Creed",
+ "appid": 3035570,
+ "sections": [
+  {
+   "id": "achievements",
+   "title": "Achievements",
+   "items": [
+    {
+     "id": "achievements.the-master-thief-of-anbar",
+     "name": "The Master Thief of Anbar",
+     "note": "Complete the Prologue · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_0"
+     }
+    },
+    {
+     "id": "achievements.la-shay-a-waqi-un-mutlaq",
+     "name": "La shay'a waqi'un mutlaq",
+     "note": "Become an Initiate of the Hidden Ones · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_1"
+     }
+    },
+    {
+     "id": "achievements.the-blood-of-a-ghoul",
+     "name": "The Blood of a Ghoul",
+     "note": "Eliminate Al-Ghul · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_2"
+     }
+    },
+    {
+     "id": "achievements.the-blood-of-a-demon",
+     "name": "The Blood of a Demon",
+     "note": "Eliminate Al-Rabisu · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_4"
+     }
+    },
+    {
+     "id": "achievements.the-blood-of-an-enchantress",
+     "name": "The Blood of an Enchantress",
+     "note": "Eliminate Al-Pairika · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_5"
+     }
+    },
+    {
+     "id": "achievements.the-blood-of-a-spymaster",
+     "name": "The Blood of a Spymaster",
+     "note": "Eliminate Al-Mardikhwar · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_6"
+     }
+    },
+    {
+     "id": "achievements.the-head-of-the-snake",
+     "name": "The Head of the Snake",
+     "note": "Eliminate the Head of the Order · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_7"
+     }
+    },
+    {
+     "id": "achievements.bal-kullun-mumkin",
+     "name": "Bal kullun mumkin",
+     "note": "Discover Basim's past · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_8"
+     }
+    },
+    {
+     "id": "achievements.serving-the-light",
+     "name": "Serving the Light",
+     "note": "Reach the maximum Hidden One Rank · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_9"
+     }
+    },
+    {
+     "id": "achievements.self-improvement",
+     "name": "Self-Improvement",
+     "note": "Unlock 23 Skills · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_10"
+     }
+    },
+    {
+     "id": "achievements.cutting-edge",
+     "name": "Cutting Edge",
+     "note": "Fully upgrade a weapon · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_11"
+     }
+    },
+    {
+     "id": "achievements.thick-skin",
+     "name": "Thick Skin",
+     "note": "Fully upgrade an outfit · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_12"
+     }
+    },
+    {
+     "id": "achievements.fashion-statement",
+     "name": "Fashion Statement",
+     "note": "Apply dye to an outfit · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_13"
+     }
+    },
+    {
+     "id": "achievements.masquerader",
+     "name": "Masquerader",
+     "note": "Obtain the two disguises in Baghdad · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_14"
+     }
+    },
+    {
+     "id": "achievements.treasure-seeker",
+     "name": "Treasure Seeker",
+     "note": "Open a token chest · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_15"
+     }
+    },
+    {
+     "id": "achievements.potion-collector",
+     "name": "Potion Collector",
+     "note": "Purchase 10 elixirs · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_16"
+     }
+    },
+    {
+     "id": "achievements.fearless",
+     "name": "Fearless",
+     "note": "Synchronize all Viewpoints in the Baghdad region · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_17"
+     }
+    },
+    {
+     "id": "achievements.bird-of-prey",
+     "name": "Bird of Prey",
+     "note": "Tag 100 guards using Enkidu · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_18"
+     }
+    },
+    {
+     "id": "achievements.explorer",
+     "name": "Explorer",
+     "note": "Explore all the Baghdad region territories · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_19"
+     }
+    },
+    {
+     "id": "achievements.defender-of-the-people",
+     "name": "Defender of the People",
+     "note": "Complete 10 faction contracts · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_20"
+     }
+    },
+    {
+     "id": "achievements.crossing-paths",
+     "name": "Crossing Paths",
+     "note": "Complete a Tale from Baghdad · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_21"
+     }
+    },
+    {
+     "id": "achievements.sage",
+     "name": "Sage",
+     "note": "Collect all lost books · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_22"
+     }
+    },
+    {
+     "id": "achievements.riddle-me-this",
+     "name": "Riddle Me This",
+     "note": "Obtain a treasure by solving an enigma · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_23"
+     }
+    },
+    {
+     "id": "achievements.tools-of-the-trade",
+     "name": "Tools of the Trade",
+     "note": "Fully upgrade all tools · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_24"
+     }
+    },
+    {
+     "id": "achievements.eagle-s-eye",
+     "name": "Eagle's Eye",
+     "note": "Kill 75 guards with throwing knives · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_25"
+     }
+    },
+    {
+     "id": "achievements.headhunter",
+     "name": "Headhunter",
+     "note": "Headshot 20 guards with throwing knives · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_26"
+     }
+    },
+    {
+     "id": "achievements.sleep-tight",
+     "name": "Sleep Tight",
+     "note": "Put 10 guards to sleep with blowdarts · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_27"
+     }
+    },
+    {
+     "id": "achievements.ambush",
+     "name": "Ambush",
+     "note": "Have 10 guards trigger traps · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_28"
+     }
+    },
+    {
+     "id": "achievements.up-in-smoke",
+     "name": "Up in Smoke",
+     "note": "Affect 20 guards with smoke bombs · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_29"
+     }
+    },
+    {
+     "id": "achievements.attention-seeker",
+     "name": "Attention Seeker",
+     "note": "Attract 10 guards with noisemakers · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_30"
+     }
+    },
+    {
+     "id": "achievements.the-hands-of-a-thief",
+     "name": "The Hands of a Thief",
+     "note": "Pickpocket 50 people · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_31"
+     }
+    },
+    {
+     "id": "achievements.you-snooze-you-lose",
+     "name": "You Snooze, You Lose",
+     "note": "Pickpocket a guard affected by a blowdart · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_0"
+     }
+    },
+    {
+     "id": "achievements.curio-collector",
+     "name": "Curio Collector",
+     "note": "Pickpocket all 18 artifacts and bring them to Dervis · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_1"
+     }
+    },
+    {
+     "id": "achievements.hoarder",
+     "name": "Hoarder",
+     "note": "Save up 2007 dirhams · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_2"
+     }
+    },
+    {
+     "id": "achievements.dawn-and-dusk",
+     "name": "Dawn and Dusk",
+     "note": "Use benches to pass time 5 times · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_3"
+     }
+    },
+    {
+     "id": "achievements.patron-of-the-arts",
+     "name": "Patron of the Arts",
+     "note": "Pay musicians 5 times · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_4"
+     }
+    },
+    {
+     "id": "achievements.patron-of-sell-swords",
+     "name": "Patron of Sell-Swords",
+     "note": "Pay mercenaries 5 times · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_5"
+     }
+    },
+    {
+     "id": "achievements.patron-of-industry",
+     "name": "Patron of Industry",
+     "note": "Pay merchant groups 5 times · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_6"
+     }
+    },
+    {
+     "id": "achievements.blade-in-the-crowd",
+     "name": "Blade in the Crowd",
+     "note": "Assassinate 10 guards while blending with the crowd · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_7"
+     }
+    },
+    {
+     "id": "achievements.surprise",
+     "name": "Surprise!",
+     "note": "Assassinate 10 guards from hiding spots · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_8"
+     }
+    },
+    {
+     "id": "achievements.the-shadow-and-the-flame",
+     "name": "The Shadow and the Flame",
+     "note": "Defeat a Shakiriyya in combat · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_9"
+     }
+    },
+    {
+     "id": "achievements.silencer",
+     "name": "Silencer",
+     "note": "Destroy a Horn Bearer's horn with a throwing knife · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_10"
+     }
+    },
+    {
+     "id": "achievements.notorious",
+     "name": "Notorious",
+     "note": "Stay at maximum notoriety for 10 minutes · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_11"
+     }
+    },
+    {
+     "id": "achievements.poster-boy",
+     "name": "Poster Boy",
+     "note": "Lower maximum notoriety by ripping wanted posters only · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_12"
+     }
+    },
+    {
+     "id": "achievements.spread-the-news",
+     "name": "Spread the News",
+     "note": "Use the services of a Munadi 3 times · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_13"
+     }
+    },
+    {
+     "id": "achievements.unstoppable",
+     "name": "Unstoppable",
+     "note": "Kill 5 guards with one use of Assassin Focus · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_14"
+     }
+    },
+    {
+     "id": "achievements.eagle-s-will",
+     "name": "Eagle's Will",
+     "note": "Survive 10 minutes in open conflict · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_15"
+     }
+    },
+    {
+     "id": "achievements.gifted-escapist",
+     "name": "Gifted Escapist",
+     "note": "Collapse 20 scaffolding structures · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_16"
+     }
+    },
+    {
+     "id": "achievements.a-true-hidden-one",
+     "name": "A True Hidden One",
+     "note": "Assassinate 10 guards in a row without triggering open conflict · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_17"
+     }
+    },
+    {
+     "id": "achievements.street-cleaner",
+     "name": "Street Cleaner",
+     "note": "Hide 5 bodies in bales of hay · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_18"
+     }
+    }
+   ]
+  },
+  {
+   "id": "valley-of-memory",
+   "title": "Valley of Memory (DLC)",
+   "items": [
+    {
+     "id": "valley-of-memory.lost-and-found",
+     "name": "Lost and Found",
+     "note": "Return all stolen goods to Hind · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_19"
+     }
+    },
+    {
+     "id": "valley-of-memory.once-upon-a-time",
+     "name": "Once Upon a Time",
+     "note": "Listen to all folktales · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_20"
+     }
+    },
+    {
+     "id": "valley-of-memory.pro-musician",
+     "name": "Pro Musician",
+     "note": "Collect all Oud melodies · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_21"
+     }
+    },
+    {
+     "id": "valley-of-memory.if-i-recall-correctly",
+     "name": "If I Recall Correctly",
+     "note": "Replay an Animus Sequence · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_22"
+     }
+    },
+    {
+     "id": "valley-of-memory.perfect-memory",
+     "name": "Perfect Memory",
+     "note": "Complete all challenges of an Animus Sequence · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_23"
+     }
+    },
+    {
+     "id": "valley-of-memory.playback",
+     "name": "Playback",
+     "note": "Unlock all Animus Sequence rewards · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_24"
+     }
+    },
+    {
+     "id": "valley-of-memory.taste-your-own-medicine",
+     "name": "Taste Your Own Medicine",
+     "note": "Poison a Poisoner · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_25"
+     }
+    },
+    {
+     "id": "valley-of-memory.like-a-local",
+     "name": "Like a Local",
+     "note": "Complete all the AlUla territories · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_26"
+     }
+    },
+    {
+     "id": "valley-of-memory.make-a-break",
+     "name": "Make a Break",
+     "note": "Escape the AlUla prison · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_27"
+     }
+    },
+    {
+     "id": "valley-of-memory.turn-the-page",
+     "name": "Turn the Page",
+     "note": "Say goodbye to Is'haq · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_28"
+     }
+    },
+    {
+     "id": "valley-of-memory.give-it-the-slip",
+     "name": "Give it the Slip",
+     "note": "Escape the AlUla prison undetected · Valley of Memory DLC · Read from Steam achievement data.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_29"
+     }
+    }
+   ]
+  },
+  {
+   "id": "viewpoints",
+   "title": "Viewpoints",
+   "items": [
+    {
+     "id": "viewpoints.all",
+     "name": "Viewpoints (21)",
+     "note": "Synchronize all 21 Viewpoints in the Baghdad region. · 21 total.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "historical-sites",
+   "title": "Historical Sites",
+   "items": [
+    {
+     "id": "historical-sites.harbiyah",
+     "name": "Harbiyah — 13 Historical Sites",
+     "note": "Visit all 13 Historical Sites in Harbiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "historical-sites.abbasiyah",
+     "name": "Abbasiyah — 15 Historical Sites",
+     "note": "Visit all 15 Historical Sites in Abbasiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "historical-sites.karkh",
+     "name": "Karkh — 11 Historical Sites",
+     "note": "Visit all 11 Historical Sites in Karkh.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "historical-sites.round-city",
+     "name": "Round City — 14 Historical Sites",
+     "note": "Visit all 14 Historical Sites in Round City.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "historical-sites.wilderness",
+     "name": "Wilderness — 13 Historical Sites",
+     "note": "Visit all 13 Historical Sites in Wilderness.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gear-chests",
+   "title": "Gear Chests",
+   "items": [
+    {
+     "id": "gear-chests.harbiyah",
+     "name": "Harbiyah — 6 Gear Chests",
+     "note": "Open all 6 Gear Chests in Harbiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "gear-chests.abbasiyah",
+     "name": "Abbasiyah — 6 Gear Chests",
+     "note": "Open all 6 Gear Chests in Abbasiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "gear-chests.karkh",
+     "name": "Karkh — 6 Gear Chests",
+     "note": "Open all 6 Gear Chests in Karkh.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "gear-chests.round-city",
+     "name": "Round City — 3 Gear Chests",
+     "note": "Open all 3 Gear Chests in Round City.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "gear-chests.wilderness",
+     "name": "Wilderness — 9 Gear Chests",
+     "note": "Open all 9 Gear Chests in Wilderness.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lost-books",
+   "title": "Lost Books",
+   "items": [
+    {
+     "id": "lost-books.harbiyah",
+     "name": "Harbiyah — 2 Lost Books",
+     "note": "Find all 2 Lost Books in Harbiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "lost-books.abbasiyah",
+     "name": "Abbasiyah — 1 Lost Book",
+     "note": "Find the Lost Book in Abbasiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "lost-books.karkh",
+     "name": "Karkh — 1 Lost Book",
+     "note": "Find the Lost Book in Karkh.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "lost-books.round-city",
+     "name": "Round City — 1 Lost Book",
+     "note": "Find the Lost Book in Round City. One is in the Palace and unlocks late in the story.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "lost-books.wilderness",
+     "name": "Wilderness — 2 Lost Books",
+     "note": "Find all 2 Lost Books in Wilderness.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dervis-artifacts",
+   "title": "Dervis' Artifacts",
+   "items": [
+    {
+     "id": "dervis-artifacts.harbiyah",
+     "name": "Harbiyah — 4 Artifacts",
+     "note": "Pickpocket all 4 Artifacts in Harbiyah. Bring artifacts to Dervis after meeting him.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "dervis-artifacts.abbasiyah",
+     "name": "Abbasiyah — 4 Artifacts",
+     "note": "Pickpocket all 4 Artifacts in Abbasiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "dervis-artifacts.karkh",
+     "name": "Karkh — 4 Artifacts",
+     "note": "Pickpocket all 4 Artifacts in Karkh.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "dervis-artifacts.round-city",
+     "name": "Round City — 3 Artifacts",
+     "note": "Pickpocket all 3 Artifacts in Round City.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "dervis-artifacts.wilderness",
+     "name": "Wilderness — 3 Artifacts",
+     "note": "Pickpocket all 3 Artifacts in Wilderness.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mysterious-shards",
+   "title": "Mysterious Shards",
+   "items": [
+    {
+     "id": "mysterious-shards.harbiyah",
+     "name": "Harbiyah — 2 Mysterious Shards",
+     "note": "Find all 2 Mysterious Shards in Harbiyah. Three shards open one chest in the Secret Chamber under the Northern Oasis.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "mysterious-shards.abbasiyah",
+     "name": "Abbasiyah — 2 Mysterious Shards",
+     "note": "Find all 2 Mysterious Shards in Abbasiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "mysterious-shards.karkh",
+     "name": "Karkh — 2 Mysterious Shards",
+     "note": "Find all 2 Mysterious Shards in Karkh.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "mysterious-shards.round-city",
+     "name": "Round City — 2 Mysterious Shards",
+     "note": "Find all 2 Mysterious Shards in Round City.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "mysterious-shards.wilderness",
+     "name": "Wilderness — 2 Mysterious Shards",
+     "note": "Find all 2 Mysterious Shards in Wilderness.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "enigmas",
+   "title": "Enigmas",
+   "items": [
+    {
+     "id": "enigmas.harbiyah",
+     "name": "Harbiyah — 3 Enigmas",
+     "note": "Find all 3 Enigmas in Harbiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "enigmas.abbasiyah",
+     "name": "Abbasiyah — 3 Enigmas",
+     "note": "Find all 3 Enigmas in Abbasiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "enigmas.karkh",
+     "name": "Karkh — 1 Enigma",
+     "note": "Find the Enigma in Karkh.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "enigmas.round-city",
+     "name": "Round City — 2 Enigmas",
+     "note": "Find all 2 Enigmas in Round City.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "enigmas.wilderness",
+     "name": "Wilderness — 3 Enigmas",
+     "note": "Find all 3 Enigmas in Wilderness.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tales-of-baghdad",
+   "title": "Tales of Baghdad",
+   "items": [
+    {
+     "id": "tales-of-baghdad.harbiyah",
+     "name": "Harbiyah — 1 Tale",
+     "note": "Complete the Tale in Harbiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "tales-of-baghdad.abbasiyah",
+     "name": "Abbasiyah — 2 Tales",
+     "note": "Complete all 2 Tales in Abbasiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "tales-of-baghdad.karkh",
+     "name": "Karkh — 1 Tale",
+     "note": "Complete the Tale in Karkh.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "tales-of-baghdad.wilderness",
+     "name": "Wilderness — 2 Tales",
+     "note": "Complete all 2 Tales in Wilderness.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "outfits",
+   "title": "Outfits",
+   "items": [
+    {
+     "id": "outfits.initiate-of-alamut",
+     "name": "Initiate of Alamut Outfit",
+     "note": "Story reward after Basim becomes an Initiate of the Hidden Ones.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "outfits.milads",
+     "name": "Milad's Outfit",
+     "note": "Gear Chest in the Secret Chamber. Requires Mysterious Shards.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "outfits.zanj-uprising",
+     "name": "Zanj Uprising Outfit",
+     "note": "Gear Chests in Harbiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "outfits.abbasid-knight",
+     "name": "Abbasid Knight Outfit",
+     "note": "Gear Chests in Abbasiyah.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "outfits.hidden-one",
+     "name": "Hidden One Outfit",
+     "note": "Gear Chests in Round City.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "outfits.rostam",
+     "name": "Rostam Outfit",
+     "note": "Reward from The Marked Coins contract.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "costumes",
+   "title": "Costumes & Disguises",
+   "items": [
+    {
+     "id": "costumes.initiate-of-alamut",
+     "name": "Initiate of Alamut Costume",
+     "note": "Story reward.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "costumes.white-patient-robe",
+     "name": "White Patient Robe",
+     "note": "Story reward from The Great Symposium.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "costumes.eunuch-tunic",
+     "name": "Eunuch Tunic",
+     "note": "Story reward from The Servant and the Impostor.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "costumes.master-assassin",
+     "name": "Master Assassin Costume",
+     "note": "Reach Master Assassin rank by defeating all Order members.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "costumes.far-east-merchant",
+     "name": "Far East Merchant Costume",
+     "note": "Buy from Traders. One of the two disguises in Baghdad.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "costumes.scholar",
+     "name": "Scholar Costume",
+     "note": "Return all 7 Lost Books to Al-Jahiz. One of the two disguises in Baghdad.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "costumes.treasure-hunter",
+     "name": "Treasure Hunter Costume",
+     "note": "Return all 18 Dervis' Artifacts to Dervis.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "swords",
+   "title": "Swords",
+   "items": [
+    {
+     "id": "swords.initiate-of-alamut",
+     "name": "Initiate of Alamut Sword",
+     "note": "Story reward from A New Beginning. Perk: Sharpened Blade.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "swords.zanj-uprising",
+     "name": "Zanj Uprising Sword",
+     "note": "Gear Chests in Harbiyah. Perk: Strike Back.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "swords.abbasid-knight",
+     "name": "Abbasid Knight Sword",
+     "note": "Gear Chests in Abbasiyah. Perk: On the Edge.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "swords.hidden-one",
+     "name": "Hidden One Sword",
+     "note": "Gear Chests in Wilderness. Perk: Venomous.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "swords.rostam",
+     "name": "Rostam Sword",
+     "note": "Reward from The Weapons Dealer contract. Perk: Chain Reaction.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "swords.shamshir-e-zomorrodnegar",
+     "name": "Shamshir-e Zomorrodnegar",
+     "note": "Gear Chest in the Secret Chamber. Perk: Blood Price.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "daggers",
+   "title": "Daggers",
+   "items": [
+    {
+     "id": "daggers.initiate-of-alamut",
+     "name": "Initiate of Alamut Dagger",
+     "note": "Story reward from A New Beginning. Perk: Aggressive Defense.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "daggers.zanj-uprising",
+     "name": "Zanj Uprising Dagger",
+     "note": "Gear Chests in Abbasiyah. Perk: Second Wind.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "daggers.abbasid-knight",
+     "name": "Abbasid Knight Dagger",
+     "note": "Gear Chests in Karkh. Perk: Resilient.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "daggers.hidden-one",
+     "name": "Hidden One Dagger",
+     "note": "Gear Chests in Wilderness. Perk: Spread.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "daggers.rostam",
+     "name": "Rostam Dagger",
+     "note": "Reward from The Satiric Poet contract. Perk: Point Blank.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "daggers.the-samsaama",
+     "name": "The Samsaama",
+     "note": "Gear Chest in the Secret Chamber. Perk: Life Steal.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "title": "Tools",
+   "items": [
+    {
+     "id": "tools.throwing-knife",
+     "name": "Throwing Knife",
+     "note": "Unlock and fully upgrade at the Banu Musa workbench.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "tools.blowdart",
+     "name": "Blowdart",
+     "note": "Unlock and fully upgrade at the Banu Musa workbench.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "tools.noisemaker",
+     "name": "Noisemaker",
+     "note": "Unlock and fully upgrade at the Banu Musa workbench.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "tools.smoke-bomb",
+     "name": "Smoke Bomb",
+     "note": "Unlock and fully upgrade at the Banu Musa workbench.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "tools.trap",
+     "name": "Trap",
+     "note": "Unlock and fully upgrade at the Banu Musa workbench.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    },
+    {
+     "id": "tools.torch",
+     "name": "Torch",
+     "note": "Starting tool. No upgrades needed.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "title": "Skills",
+   "items": [
+    {
+     "id": "skills.all",
+     "name": "Unlock all 23 Skills",
+     "note": "Unlock all skills in the Phantom, Trickster and Predator trees.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  },
+  {
+   "id": "contracts",
+   "title": "Contracts",
+   "items": [
+    {
+     "id": "contracts.all",
+     "name": "Complete all 19 Faction Contracts",
+     "note": "Contracts unlock after Zeroing In. Only 10 are needed for Defender of the People; all 19 give extra rewards and gear.",
+     "target": 1,
+     "manual": true,
+     "check": {
+      "type": "manual"
+     }
+    }
+   ]
+  }
+ ]
+}

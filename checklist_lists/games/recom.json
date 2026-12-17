@@ -1,0 +1,6045 @@
+{
+ "schema": 2,
+ "id": "recom",
+ "title": "Kingdom Hearts Re:Chain of Memories",
+ "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
+ "appid": 2552430,
+ "save": {
+  "kind": "khrecom-png",
+  "glob": "Documents/My Games/KINGDOM HEARTS HD 1.5+2.5 ReMIX/Steam/*/KHReCoM_WW.png"
+ },
+ "sections": [
+  {
+   "id": "sleights",
+   "title": "Sora's Sleights",
+   "items": [
+    {
+     "id": "sleights.sliding-dash",
+     "name": "Sliding Dash",
+     "note": "Attack Sleights · 3 attack cards of the same type / Total value 10-15 · Reach level 2",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 0
+     }
+    },
+    {
+     "id": "sleights.stun-impact",
+     "name": "Stun Impact",
+     "note": "Attack Sleights · 3 attack cards of the same type / Total value 20-23 · Reach level 7",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 2
+     }
+    },
+    {
+     "id": "sleights.strike-raid",
+     "name": "Strike Raid",
+     "note": "Attack Sleights · 3 attack cards / Total value 24-26 · Reach level 12",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 4
+     }
+    },
+    {
+     "id": "sleights.blitz",
+     "name": "Blitz",
+     "note": "Attack Sleights · 3 attack cards of differing types / Total value 10-15 · Reach level 17",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 1
+     }
+    },
+    {
+     "id": "sleights.zantetsuken",
+     "name": "Zantetsuken",
+     "note": "Attack Sleights · 3 attack cards / Total value 0 or 27 · Reach level 22",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 3
+     }
+    },
+    {
+     "id": "sleights.sonic-blade",
+     "name": "Sonic Blade",
+     "note": "Attack Sleights · 3 attack cards of differing types / Total value 20-23 · Reach level 27",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 5
+     }
+    },
+    {
+     "id": "sleights.ars-arcanum",
+     "name": "Ars Arcanum",
+     "note": "Attack Sleights · 3 attack cards / Total value 1-6 · Reach level 42",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 6
+     }
+    },
+    {
+     "id": "sleights.ragnarok",
+     "name": "Ragnarok",
+     "note": "Attack Sleights · 3 attack cards / Total value 7-9 · Reach level 52",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 7
+     }
+    },
+    {
+     "id": "sleights.trinity-limit",
+     "name": "Trinity Limit",
+     "note": "Attack Sleights · Attack card + Donald + Goofy · Reach Floor 13",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 8
+     }
+    },
+    {
+     "id": "sleights.fira",
+     "name": "Fira",
+     "note": "Magic Sleights · Fire + Fire · Unlock the Fire card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 9
+     }
+    },
+    {
+     "id": "sleights.firaga",
+     "name": "Firaga",
+     "note": "Magic Sleights · Fire + Fire + Fire · Unlock the Fire card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 16
+     }
+    },
+    {
+     "id": "sleights.blizzara",
+     "name": "Blizzara",
+     "note": "Magic Sleights · Blizzard + Blizzard · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 10
+     }
+    },
+    {
+     "id": "sleights.blizzaga",
+     "name": "Blizzaga",
+     "note": "Magic Sleights · Blizzard + Blizzard + Blizzard · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 17
+     }
+    },
+    {
+     "id": "sleights.thundara",
+     "name": "Thundara",
+     "note": "Magic Sleights · Thunder + Thunder · Unlock the Thunder card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 11
+     }
+    },
+    {
+     "id": "sleights.thundaga",
+     "name": "Thundaga",
+     "note": "Magic Sleights · Thunder + Thunder + Thunder · Unlock the Thunder card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 18
+     }
+    },
+    {
+     "id": "sleights.cura",
+     "name": "Cura",
+     "note": "Magic Sleights · Cure + Cure · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 12
+     }
+    },
+    {
+     "id": "sleights.curaga",
+     "name": "Curaga",
+     "note": "Magic Sleights · Cure + Cure + Cure · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 19
+     }
+    },
+    {
+     "id": "sleights.gravira",
+     "name": "Gravira",
+     "note": "Magic Sleights · Gravity + Gravity · Unlock the Gravity card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 13
+     }
+    },
+    {
+     "id": "sleights.graviga",
+     "name": "Graviga",
+     "note": "Magic Sleights · Gravity + Gravity + Gravity · Unlock the Gravity card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 20
+     }
+    },
+    {
+     "id": "sleights.stopra",
+     "name": "Stopra",
+     "note": "Magic Sleights · Stop + Stop · Unlock the Stop card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 14
+     }
+    },
+    {
+     "id": "sleights.stopga",
+     "name": "Stopga",
+     "note": "Magic Sleights · Stop + Stop + Stop · Unlock the Stop card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 21
+     }
+    },
+    {
+     "id": "sleights.aerora",
+     "name": "Aerora",
+     "note": "Magic Sleights · Aero + Aero · Unlock the Aero card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 15
+     }
+    },
+    {
+     "id": "sleights.aeroga",
+     "name": "Aeroga",
+     "note": "Magic Sleights · Aero + Aero + Aero · Unlock the Aero card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 22
+     }
+    },
+    {
+     "id": "sleights.warpinator",
+     "name": "Warpinator",
+     "note": "Magic Sleights · Stop + Gravity + Aero · Treasure chest in any bounty room in Twilight Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 39
+     }
+    },
+    {
+     "id": "sleights.warp",
+     "name": "Warp",
+     "note": "Magic Sleights · Stop + Aero + Aero · Treasure chest in Room of Rewards in Agrabah",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 40
+     }
+    },
+    {
+     "id": "sleights.blizzard-raid",
+     "name": "Blizzard Raid",
+     "note": "Magic Sleights · Blizzard + attack card + attack card · Treasure chest in any bounty room in Olympus Coliseum",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 24
+     }
+    },
+    {
+     "id": "sleights.synchro",
+     "name": "Synchro",
+     "note": "Magic Sleights · Cure + Gravity + Aero · Treasure chest in Room of Rewards in Wonderland",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 44
+     }
+    },
+    {
+     "id": "sleights.fire-raid",
+     "name": "Fire Raid",
+     "note": "Magic Sleights · Fire + attack card + attack card · Treasure chest in any bounty room in Monstro",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 23
+     }
+    },
+    {
+     "id": "sleights.aqua-splash",
+     "name": "Aqua Splash",
+     "note": "Magic Sleights · Blizzard + Fire + Aero · Treasure chest in Room of Rewards in Monstro",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 33
+     }
+    },
+    {
+     "id": "sleights.terror",
+     "name": "Terror",
+     "note": "Magic Sleights · Summon card + Summon card + Jack / Simba + Mushu + Item card · Earned at the start of Halloween Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 43
+     }
+    },
+    {
+     "id": "sleights.gifted-miracle",
+     "name": "Gifted Miracle",
+     "note": "Magic Sleights · Summon card + Magic card + Jack / Bambi + Blizzard + Item card · Treasure chest in any bounty room in Halloween Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 45
+     }
+    },
+    {
+     "id": "sleights.bind",
+     "name": "Bind",
+     "note": "Magic Sleights · Gravity + Stop + Magic card · Treasure chest in Room of Rewards in Halloween Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 41
+     }
+    },
+    {
+     "id": "sleights.shock-impact",
+     "name": "Shock Impact",
+     "note": "Magic Sleights · Simba + Attack card + Attack card · Treasure chest in any bounty room in Atlantica",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 36
+     }
+    },
+    {
+     "id": "sleights.homing-blizzara",
+     "name": "Homing Blizzara",
+     "note": "Magic Sleights · Aero + Blizzard + Magic card · Treasure chest in any bounty room in Atlantica",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 32
+     }
+    },
+    {
+     "id": "sleights.quake",
+     "name": "Quake",
+     "note": "Magic Sleights · Gravity + Simba + Magic card · Treasure chest in Room of Rewards in Atlantica",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 38
+     }
+    },
+    {
+     "id": "sleights.teleport",
+     "name": "Teleport",
+     "note": "Magic Sleights · Magic card + Magic card + Peter Pan / Stop + Aero + Item card · Treasure chest in any bounty room in Neverland",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 46
+     }
+    },
+    {
+     "id": "sleights.thunder-raid",
+     "name": "Thunder Raid",
+     "note": "Magic Sleights · Thunder + Attack card + Attack card · Treasure chest in Room of Rewards in Neverland",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 25
+     }
+    },
+    {
+     "id": "sleights.confuse",
+     "name": "Confuse",
+     "note": "Magic Sleights · Genie + Tinker Bell + Summon card · Find Pigglet in the 100 Acre Wood",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 42
+     }
+    },
+    {
+     "id": "sleights.firaga-burst",
+     "name": "Firaga Burst",
+     "note": "Magic Sleights · Fire + Fire + Gravity · Clear Balloon Glider in the 100 Acre Wood",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 28
+     }
+    },
+    {
+     "id": "sleights.reflect-raid",
+     "name": "Reflect Raid",
+     "note": "Magic Sleights · Cloud + Attack card + Attack card · Treasure chest in any bounty room in Hollow Bastion",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 26
+     }
+    },
+    {
+     "id": "sleights.magnet-spiral",
+     "name": "Magnet Spiral",
+     "note": "Magic Sleights · Gravity + Gravity + Attack card · Defeat Riku in Floor 8",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 34
+     }
+    },
+    {
+     "id": "sleights.lethal-frame",
+     "name": "Lethal Frame",
+     "note": "Magic Sleights · Stop + Attack card + Attack card · Reach level 32",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 35
+     }
+    },
+    {
+     "id": "sleights.tornado",
+     "name": "Tornado",
+     "note": "Magic Sleights · Aero + Gravity + Summon card · Reach level 37",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 37
+     }
+    },
+    {
+     "id": "sleights.freeze",
+     "name": "Freeze",
+     "note": "Magic Sleights · Blizzard + Blizzard + Stop · Defeat Vexen in Floor 10",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 31
+     }
+    },
+    {
+     "id": "sleights.judgment",
+     "name": "Judgment",
+     "note": "Magic Sleights · Aero + Attack card + Attack card · Treasure chest in any bounty room in Destiny Islands",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 27
+     }
+    },
+    {
+     "id": "sleights.holy",
+     "name": "Holy",
+     "note": "Magic Sleights · Mega-Ether + Megalixir + Item card · Reach level 47",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 47
+     }
+    },
+    {
+     "id": "sleights.raging-storm",
+     "name": "Raging Storm",
+     "note": "Magic Sleights · Aero + Fire + Fire · Treasure chest in any bounty room in Castle Oblivion",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 29
+     }
+    },
+    {
+     "id": "sleights.mega-flare",
+     "name": "Mega Flare",
+     "note": "Magic Sleights · Mushu + Fire + Fire · Reach level 57",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 30
+     }
+    },
+    {
+     "id": "sleights.proud-roar-lv2",
+     "name": "Proud Roar LV2",
+     "note": "Summon Sleights · Simba + Simba · Unlock the Simba card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 48
+     }
+    },
+    {
+     "id": "sleights.proud-roar-lv3",
+     "name": "Proud Roar LV3",
+     "note": "Summon Sleights · Simba + Simba + Simba · Unlock the Simba card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 49
+     }
+    },
+    {
+     "id": "sleights.showtime-lv2",
+     "name": "Showtime LV2",
+     "note": "Summon Sleights · Genie + Genie · Unlock the Genie card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 57
+     }
+    },
+    {
+     "id": "sleights.showtime-lv3",
+     "name": "Showtime LV3",
+     "note": "Summon Sleights · Genie + Genie + Genie · Unlock the Genie card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 58
+     }
+    },
+    {
+     "id": "sleights.cross-slash",
+     "name": "Cross-slash",
+     "note": "Summon Sleights · Cloud + Cloud · Unlock the Cloud card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 61
+     }
+    },
+    {
+     "id": "sleights.cross-slash-2",
+     "name": "Cross-slash+",
+     "note": "Summon Sleights · Cloud + Stop + Attack card · Clear Veggie Panic in the 100 Acre Wood",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 63
+     }
+    },
+    {
+     "id": "sleights.omnislash",
+     "name": "Omnislash",
+     "note": "Summon Sleights · Cloud + Cloud + Cloud · Unlock the Cloud card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 62
+     }
+    },
+    {
+     "id": "sleights.splash-lv2",
+     "name": "Splash LV2",
+     "note": "Summon Sleights · Dumbo + Dumbo · Unlock the Dumbo card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 50
+     }
+    },
+    {
+     "id": "sleights.splash-lv3",
+     "name": "Splash LV3",
+     "note": "Summon Sleights · Dumbo + Dumbo + Dumbo · Unlock the Dumbo card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 51
+     }
+    },
+    {
+     "id": "sleights.twinkle-lv2",
+     "name": "Twinkle LV2",
+     "note": "Summon Sleights · Tinker Bell + Tinker Bell · Unlock the Tinker Bell card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 59
+     }
+    },
+    {
+     "id": "sleights.twinkle-lv3",
+     "name": "Twinkle LV3",
+     "note": "Summon Sleights · Tinker Bell + Tinker Bell + Tinker Bell · Unlock the Tinker Bell card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 60
+     }
+    },
+    {
+     "id": "sleights.paradise-lv2",
+     "name": "Paradise LV2",
+     "note": "Summon Sleights · Bambi + Bambi · Unlock the Bambi card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 52
+     }
+    },
+    {
+     "id": "sleights.paradise-lv3",
+     "name": "Paradise LV3",
+     "note": "Summon Sleights · Bambi + Bambi + Bambi · Unlock the Bambi card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 53
+     }
+    },
+    {
+     "id": "sleights.idyll-romp",
+     "name": "Idyll Romp",
+     "note": "Summon Sleights · Bambi + Attack card + Attack card · Clear Tigger's Jump-a-Thon in the 100 Acre Wood",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 54
+     }
+    },
+    {
+     "id": "sleights.flare-breath-lv2",
+     "name": "Flare Breath LV2",
+     "note": "Summon Sleights · Mushu + Mushu · Unlock the Mushu card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 55
+     }
+    },
+    {
+     "id": "sleights.flare-breath-lv3",
+     "name": "Flare Breath LV3",
+     "note": "Summon Sleights · Mushu + Mushu + Mushu · Unlock the Mushu card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 56
+     }
+    },
+    {
+     "id": "sleights.magic-lv2",
+     "name": "Magic LV2",
+     "note": "Friend Sleights · Donald + Donald · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 64
+     }
+    },
+    {
+     "id": "sleights.magic-lv3",
+     "name": "Magic LV3",
+     "note": "Friend Sleights · Donald + Donald + Donald · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 65
+     }
+    },
+    {
+     "id": "sleights.stardust-blitz",
+     "name": "Stardust Blitz",
+     "note": "Friend Sleights · Donald + Fire · Treasure chest in Room of Rewards in Twilight Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 66
+     }
+    },
+    {
+     "id": "sleights.goofy-tornado-lv2",
+     "name": "Goofy Tornado LV2",
+     "note": "Friend Sleights · Goofy + Goofy · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 67
+     }
+    },
+    {
+     "id": "sleights.goofy-tornado-lv3",
+     "name": "Goofy Tornado LV3",
+     "note": "Friend Sleights · Goofy + Goofy + Goofy · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 68
+     }
+    },
+    {
+     "id": "sleights.goofy-smash",
+     "name": "Goofy Smash",
+     "note": "Friend Sleights · Goofy + Attack card · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 69
+     }
+    },
+    {
+     "id": "sleights.wild-crash",
+     "name": "Wild Crash",
+     "note": "Friend Sleights · Goofy + Donald + Attack card · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 70
+     }
+    },
+    {
+     "id": "sleights.lucky-bounty-lv2",
+     "name": "Lucky Bounty LV2",
+     "note": "Friend Sleights · Pluto + Pluto · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 81
+     }
+    },
+    {
+     "id": "sleights.lucky-bounty-lv3",
+     "name": "Lucky Bounty LV3",
+     "note": "Friend Sleights · Pluto + Pluto + Pluto · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 82
+     }
+    },
+    {
+     "id": "sleights.sandstorm-lv2",
+     "name": "Sandstorm LV2",
+     "note": "Friend Sleights · Aladdin + Aladdin · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 71
+     }
+    },
+    {
+     "id": "sleights.sandstorm-lv3",
+     "name": "Sandstorm LV3",
+     "note": "Friend Sleights · Aladdin + Aladdin + Aladdin · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 72
+     }
+    },
+    {
+     "id": "sleights.surprise-lv2",
+     "name": "Surprise! LV2",
+     "note": "Friend Sleights · Jack + Jack · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 73
+     }
+    },
+    {
+     "id": "sleights.surprise-lv3",
+     "name": "Surprise! LV3",
+     "note": "Friend Sleights · Jack + Jack + Jack · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 74
+     }
+    },
+    {
+     "id": "sleights.spiral-wave-lv2",
+     "name": "Spiral Wave LV2",
+     "note": "Friend Sleights · Ariel + Ariel · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 75
+     }
+    },
+    {
+     "id": "sleights.spiral-wave-lv3",
+     "name": "Spiral Wave LV3",
+     "note": "Friend Sleights · Ariel + Ariel + Ariel · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 76
+     }
+    },
+    {
+     "id": "sleights.hummingbird-lv2",
+     "name": "Hummingbird LV2",
+     "note": "Friend Sleights · Peter Pan + Peter Pan · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 77
+     }
+    },
+    {
+     "id": "sleights.hummingbird-lv3",
+     "name": "Hummingbird LV3",
+     "note": "Friend Sleights · Peter Pan + Peter Pan + Peter Pan · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 78
+     }
+    },
+    {
+     "id": "sleights.furious-volley-lv2",
+     "name": "Furious Volley LV2",
+     "note": "Friend Sleights · The Beast + The Beast · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 79
+     }
+    },
+    {
+     "id": "sleights.furious-volley-lv3",
+     "name": "Furious Volley LV3",
+     "note": "Friend Sleights · The Beast + The Beast + The Beast · Unlocked during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "sleights_sora",
+      "index": 80
+     }
+    }
+   ]
+  },
+  {
+   "id": "cards-sora",
+   "title": "Card Index (Sora)",
+   "items": [
+    {
+     "id": "cards-sora.kingdom-key",
+     "name": "Kingdom Key",
+     "note": "Attack Cards · All floors · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 0
+     }
+    },
+    {
+     "id": "cards-sora.three-wishes",
+     "name": "Three Wishes",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop / after arriving in Agrabah",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 1
+     }
+    },
+    {
+     "id": "cards-sora.crabclaw",
+     "name": "Crabclaw",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop / after arriving in Atlantica",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 2
+     }
+    },
+    {
+     "id": "cards-sora.pumpkinhead",
+     "name": "Pumpkinhead",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop / after arriving in Halloween Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 3
+     }
+    },
+    {
+     "id": "cards-sora.fairy-harp",
+     "name": "Fairy Harp",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop / after arriving in Neverland",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 4
+     }
+    },
+    {
+     "id": "cards-sora.wishing-star",
+     "name": "Wishing Star",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop / after arriving in Monstro",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 5
+     }
+    },
+    {
+     "id": "cards-sora.spellbinder",
+     "name": "Spellbinder",
+     "note": "Attack Cards · 100 Acre Wood · Treasure chest in Tigger's Playground",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 6
+     }
+    },
+    {
+     "id": "cards-sora.metal-chocobo",
+     "name": "Metal Chocobo",
+     "note": "Attack Cards · Olympus Coliseum · Treasure chest in Room of Rewards (1st reward)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 7
+     }
+    },
+    {
+     "id": "cards-sora.olympia",
+     "name": "Olympia",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop / after arriving in Olympus Coliseum",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 8
+     }
+    },
+    {
+     "id": "cards-sora.lionheart",
+     "name": "Lionheart",
+     "note": "Attack Cards · Traverse Town · Treasure chest in Room of Rewards (1st reward)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 9
+     }
+    },
+    {
+     "id": "cards-sora.lady-luck",
+     "name": "Lady Luck",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop / after arriving in Wonderland",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 10
+     }
+    },
+    {
+     "id": "cards-sora.divine-rose",
+     "name": "Divine Rose",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop / after arriving in Hollow Bastion",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 11
+     }
+    },
+    {
+     "id": "cards-sora.oathkeeper",
+     "name": "Oathkeeper",
+     "note": "Attack Cards · Destiny Islands · Story progression (Floor 12)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 12
+     }
+    },
+    {
+     "id": "cards-sora.oblivion",
+     "name": "Oblivion",
+     "note": "Attack Cards · Castle Oblivion 12F · Story progression (Floor 12)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 13
+     }
+    },
+    {
+     "id": "cards-sora.ultima-weapon",
+     "name": "Ultima Weapon",
+     "note": "Attack Cards · Castle Oblivion · Breakable objects and treasure chests in Castle Oblivion after clearing Riku's story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 14
+     }
+    },
+    {
+     "id": "cards-sora.diamond-dust",
+     "name": "Diamond Dust",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop after the first battle with Marluxia",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 15
+     }
+    },
+    {
+     "id": "cards-sora.one-winged-angel",
+     "name": "One-Winged Angel",
+     "note": "Attack Cards · All floors · Breakable objects, treasure chests and Moogle Shop after the first battle with Marluxia",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 16
+     }
+    },
+    {
+     "id": "cards-sora.star-seeker",
+     "name": "Star Seeker",
+     "note": "Attack Cards · Castle Oblivion · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 17
+     }
+    },
+    {
+     "id": "cards-sora.total-eclipse",
+     "name": "Total Eclipse",
+     "note": "Attack Cards · Olympus Coliseum · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 18
+     }
+    },
+    {
+     "id": "cards-sora.midnight-roar",
+     "name": "Midnight Roar",
+     "note": "Attack Cards · Neverland · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 19
+     }
+    },
+    {
+     "id": "cards-sora.maverick-flare",
+     "name": "Maverick Flare",
+     "note": "Attack Cards · Traverse Town · Treasure chest in any bounty room after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 20
+     }
+    },
+    {
+     "id": "cards-sora.two-become-one",
+     "name": "Two Become One",
+     "note": "Attack Cards · Destiny Islands · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 21
+     }
+    },
+    {
+     "id": "cards-sora.bond-of-flame",
+     "name": "Bond of Flame",
+     "note": "Attack Cards · Halloween Town · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 22
+     }
+    },
+    {
+     "id": "cards-sora.fire",
+     "name": "Fire",
+     "note": "Magic Cards · Castle Oblivion 1F · Defeat Axel",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 23
+     }
+    },
+    {
+     "id": "cards-sora.blizzard",
+     "name": "Blizzard",
+     "note": "Magic Cards · Traverse Town · Clear the tutorial",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 24
+     }
+    },
+    {
+     "id": "cards-sora.thunder",
+     "name": "Thunder",
+     "note": "Magic Cards · Castle Oblivion 6F · Defeat Larxene",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 25
+     }
+    },
+    {
+     "id": "cards-sora.cure",
+     "name": "Cure",
+     "note": "Magic Cards · Traverse Town · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 26
+     }
+    },
+    {
+     "id": "cards-sora.gravity",
+     "name": "Gravity",
+     "note": "Magic Cards · Agrabah · Treasure chest in any bounty room",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 27
+     }
+    },
+    {
+     "id": "cards-sora.stop",
+     "name": "Stop",
+     "note": "Magic Cards · Wonderland · Treasure chest in any bounty room",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 28
+     }
+    },
+    {
+     "id": "cards-sora.aero",
+     "name": "Aero",
+     "note": "Magic Cards · Castle Oblivion 7F · Defeat Riku",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 29
+     }
+    },
+    {
+     "id": "cards-sora.simba",
+     "name": "Simba",
+     "note": "Summon Cards · Traverse Town · Clear the Room of Beginnings",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 30
+     }
+    },
+    {
+     "id": "cards-sora.genie",
+     "name": "Genie",
+     "note": "Summon Cards · Agrabah · Clear the Room of Truth",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 31
+     }
+    },
+    {
+     "id": "cards-sora.bambi",
+     "name": "Bambi",
+     "note": "Summon Cards · 100 Acre Wood · Clear the story of this world",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 32
+     }
+    },
+    {
+     "id": "cards-sora.dumbo",
+     "name": "Dumbo",
+     "note": "Summon Cards · Monstro · Clear the Room of Truth",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 33
+     }
+    },
+    {
+     "id": "cards-sora.tinker-bell",
+     "name": "Tinker Bell",
+     "note": "Summon Cards · Neverland · Clear the Room of Truth",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 34
+     }
+    },
+    {
+     "id": "cards-sora.mushu",
+     "name": "Mushu",
+     "note": "Summon Cards · Hollow Bastion · Treasure chest in Room of Rewards (1st reward)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 35
+     }
+    },
+    {
+     "id": "cards-sora.cloud",
+     "name": "Cloud",
+     "note": "Summon Cards · Olympus Coliseum · Clear the Room of Truth",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 36
+     }
+    },
+    {
+     "id": "cards-sora.potion",
+     "name": "Potion",
+     "note": "Item Cards · Traverse Town · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 37
+     }
+    },
+    {
+     "id": "cards-sora.hi-potion",
+     "name": "Hi-Potion",
+     "note": "Item Cards · Olympus Coliseum · Clear the Room of Guidance",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 38
+     }
+    },
+    {
+     "id": "cards-sora.mega-potion",
+     "name": "Mega-Potion",
+     "note": "Item Cards · Castle Oblivion 11F · Defeat Riku",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 39
+     }
+    },
+    {
+     "id": "cards-sora.ether",
+     "name": "Ether",
+     "note": "Item Cards · Agrabah · Clear the Room of Guidance",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 40
+     }
+    },
+    {
+     "id": "cards-sora.mega-ether",
+     "name": "Mega-Ether",
+     "note": "Item Cards · 100 Acre Wood · Clear the Whirlwind Plunge mini-game",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 41
+     }
+    },
+    {
+     "id": "cards-sora.elixir",
+     "name": "Elixir",
+     "note": "Item Cards · 100 Acre Wood · Clear the Bumble-Rumble mini-game",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 42
+     }
+    },
+    {
+     "id": "cards-sora.megalixir",
+     "name": "Megalixir",
+     "note": "Item Cards · Destiny Islands · Treasure chest in Room of Rewards (1st reward)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 43
+     }
+    },
+    {
+     "id": "cards-sora.donald",
+     "name": "Donald",
+     "note": "Friend Cards · All floors · Pick it up during battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 44
+     }
+    },
+    {
+     "id": "cards-sora.goofy",
+     "name": "Goofy",
+     "note": "Friend Cards · All floors · Pick it up during battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 45
+     }
+    },
+    {
+     "id": "cards-sora.aladdin",
+     "name": "Aladdin",
+     "note": "Friend Cards · Agrabah · Pick it up during battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 46
+     }
+    },
+    {
+     "id": "cards-sora.ariel",
+     "name": "Ariel",
+     "note": "Friend Cards · Atlantica · Pick it up during battle (available after clearing the Room of Guidance)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 47
+     }
+    },
+    {
+     "id": "cards-sora.jack",
+     "name": "Jack",
+     "note": "Friend Cards · Halloween Town · Pick it up during battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 48
+     }
+    },
+    {
+     "id": "cards-sora.peter-pan",
+     "name": "Peter Pan",
+     "note": "Friend Cards · Neverland · Pick it up during battle (available after clearing the Room of Beginnings)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 49
+     }
+    },
+    {
+     "id": "cards-sora.the-beast",
+     "name": "The Beast",
+     "note": "Friend Cards · Hollow Bastion · Pick it up during battle (available after clearing the Room of Guidance)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 50
+     }
+    },
+    {
+     "id": "cards-sora.pluto",
+     "name": "Pluto",
+     "note": "Friend Cards · All floors · Pick it up during battle (available when running out of cards; Tip: create a deck with only 3 cards and use sleights to run out of cards)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 51
+     }
+    },
+    {
+     "id": "cards-sora.shadow",
+     "name": "Shadow",
+     "note": "Enemy Cards · All early floors · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 52
+     }
+    },
+    {
+     "id": "cards-sora.soldier",
+     "name": "Soldier",
+     "note": "Enemy Cards · Traverse Town, Wonderland, Twilight Town · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 53
+     }
+    },
+    {
+     "id": "cards-sora.powerwild",
+     "name": "Powerwild",
+     "note": "Enemy Cards · Olympus Coliseum · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 54
+     }
+    },
+    {
+     "id": "cards-sora.bouncywild",
+     "name": "Bouncywild",
+     "note": "Enemy Cards · Olympus Coliseum · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 55
+     }
+    },
+    {
+     "id": "cards-sora.large-body",
+     "name": "Large Body",
+     "note": "Enemy Cards · Olympus Coliseum, Wonderland · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 56
+     }
+    },
+    {
+     "id": "cards-sora.fat-bandit",
+     "name": "Fat Bandit",
+     "note": "Enemy Cards · Agrabah · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 57
+     }
+    },
+    {
+     "id": "cards-sora.sea-neon",
+     "name": "Sea Neon",
+     "note": "Enemy Cards · Atlantica · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 58
+     }
+    },
+    {
+     "id": "cards-sora.bandit",
+     "name": "Bandit",
+     "note": "Enemy Cards · Agrabah · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 59
+     }
+    },
+    {
+     "id": "cards-sora.pirate",
+     "name": "Pirate",
+     "note": "Enemy Cards · Neverland · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 60
+     }
+    },
+    {
+     "id": "cards-sora.red-nocturne",
+     "name": "Red Nocturne",
+     "note": "Enemy Cards · Traverse Town, Wonderland · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 61
+     }
+    },
+    {
+     "id": "cards-sora.blue-rapsody",
+     "name": "Blue Rapsody",
+     "note": "Enemy Cards · Traverse Town, Olympus Coliseum · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 62
+     }
+    },
+    {
+     "id": "cards-sora.yellow-opera",
+     "name": "Yellow Opera",
+     "note": "Enemy Cards · Agrabah, Monstro, Neverland · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 63
+     }
+    },
+    {
+     "id": "cards-sora.green-requiem",
+     "name": "Green Requiem",
+     "note": "Enemy Cards · Agrabah, Monstro · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 64
+     }
+    },
+    {
+     "id": "cards-sora.wizard",
+     "name": "Wizard",
+     "note": "Enemy Cards · Hollow Bastion, Castle Oblivion · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 65
+     }
+    },
+    {
+     "id": "cards-sora.air-soldier",
+     "name": "Air Soldier",
+     "note": "Enemy Cards · Monstro, Twiilight Town · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 66
+     }
+    },
+    {
+     "id": "cards-sora.barrel-spider",
+     "name": "Barrel Spider",
+     "note": "Enemy Cards · Agrabah, Neverland · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 67
+     }
+    },
+    {
+     "id": "cards-sora.wight-knight",
+     "name": "Wight Knight",
+     "note": "Enemy Cards · Halloween Town · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 68
+     }
+    },
+    {
+     "id": "cards-sora.air-pirate",
+     "name": "Air Pirate",
+     "note": "Enemy Cards · Neverland · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 69
+     }
+    },
+    {
+     "id": "cards-sora.gargoyle",
+     "name": "Gargoyle",
+     "note": "Enemy Cards · Halloween Town · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 70
+     }
+    },
+    {
+     "id": "cards-sora.search-ghost",
+     "name": "Search Ghost",
+     "note": "Enemy Cards · Halloween Town, Atlantica · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 71
+     }
+    },
+    {
+     "id": "cards-sora.aquatank",
+     "name": "Aquatank",
+     "note": "Enemy Cards · Atlantica · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 72
+     }
+    },
+    {
+     "id": "cards-sora.screwdiver",
+     "name": "Screwdiver",
+     "note": "Enemy Cards · Atlantica · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 73
+     }
+    },
+    {
+     "id": "cards-sora.wyvern",
+     "name": "Wyvern",
+     "note": "Enemy Cards · Hollow Bastion, Castle Oblivion · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 74
+     }
+    },
+    {
+     "id": "cards-sora.defender",
+     "name": "Defender",
+     "note": "Enemy Cards · Hollow Bastion, Castle Oblivion · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 75
+     }
+    },
+    {
+     "id": "cards-sora.white-mushroom",
+     "name": "White Mushroom",
+     "note": "Enemy Cards · All floors · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 76
+     }
+    },
+    {
+     "id": "cards-sora.black-fungus",
+     "name": "Black Fungus",
+     "note": "Enemy Cards · All floors · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 77
+     }
+    },
+    {
+     "id": "cards-sora.creeper-plant",
+     "name": "Creeper Plant",
+     "note": "Enemy Cards · Wonderland, Destiny Islands · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 78
+     }
+    },
+    {
+     "id": "cards-sora.tornado-step",
+     "name": "Tornado Step",
+     "note": "Enemy Cards · Monstro, Destiny Islands · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 79
+     }
+    },
+    {
+     "id": "cards-sora.crescendo",
+     "name": "Crescendo",
+     "note": "Enemy Cards · Wonderland, Destiny Islands · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 80
+     }
+    },
+    {
+     "id": "cards-sora.neoshadow",
+     "name": "Neoshadow",
+     "note": "Enemy Cards · Castle Oblivion · Randomly dropped at the end of a battle with this Heartless",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 81
+     }
+    },
+    {
+     "id": "cards-sora.guard-armor",
+     "name": "Guard Armor",
+     "note": "Enemy Cards · Traverse Town · Clear Traverse Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 82
+     }
+    },
+    {
+     "id": "cards-sora.hades",
+     "name": "Hades",
+     "note": "Enemy Cards · Olympus Coliseum · Clear Olympus Coliseum",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 83
+     }
+    },
+    {
+     "id": "cards-sora.trickmaster",
+     "name": "Trickmaster",
+     "note": "Enemy Cards · Wonderland · Clear Wonderland",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 84
+     }
+    },
+    {
+     "id": "cards-sora.jafar",
+     "name": "Jafar",
+     "note": "Enemy Cards · Agrabah · Clear Agrabah",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 85
+     }
+    },
+    {
+     "id": "cards-sora.ursula",
+     "name": "Ursula",
+     "note": "Enemy Cards · Atlantica · Clear Atlantica",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 86
+     }
+    },
+    {
+     "id": "cards-sora.oogie-boogie",
+     "name": "Oogie Boogie",
+     "note": "Enemy Cards · Halloween Town · Clear Halloween Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 87
+     }
+    },
+    {
+     "id": "cards-sora.parasite-cage",
+     "name": "Parasite Cage",
+     "note": "Enemy Cards · Monstro · Clear Monstro",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 88
+     }
+    },
+    {
+     "id": "cards-sora.hook",
+     "name": "Hook",
+     "note": "Enemy Cards · Neverland · Clear Neverland",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 89
+     }
+    },
+    {
+     "id": "cards-sora.malificent",
+     "name": "Malificent",
+     "note": "Enemy Cards · Hollow Bastion · Clear Hollow Bastion",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 90
+     }
+    },
+    {
+     "id": "cards-sora.darkside",
+     "name": "Darkside",
+     "note": "Enemy Cards · Destiny Islands · Clear Destiny Islands",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 91
+     }
+    },
+    {
+     "id": "cards-sora.riku-replica",
+     "name": "Riku Replica",
+     "note": "Enemy Cards · Castle Oblivion · During Castle Oblivion",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 92
+     }
+    },
+    {
+     "id": "cards-sora.card-soldier",
+     "name": "Card Soldier",
+     "note": "Enemy Cards · Wonderland · During Wonderland",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 93
+     }
+    },
+    {
+     "id": "cards-sora.ansem",
+     "name": "Ansem",
+     "note": "Enemy Cards · Twilight Town · Treasure chest in any bounty room after clearing Riku's story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 94
+     }
+    },
+    {
+     "id": "cards-sora.xemnas",
+     "name": "Xemnas",
+     "note": "Enemy Cards · Wonderland · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 95
+     }
+    },
+    {
+     "id": "cards-sora.xigbar",
+     "name": "Xigbar",
+     "note": "Enemy Cards · Hollow Bastion · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 96
+     }
+    },
+    {
+     "id": "cards-sora.xaldin",
+     "name": "Xaldin",
+     "note": "Enemy Cards · Monstro · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 97
+     }
+    },
+    {
+     "id": "cards-sora.vexen",
+     "name": "Vexen",
+     "note": "Enemy Cards · Twilight Town · Clear Twilight Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 98
+     }
+    },
+    {
+     "id": "cards-sora.lexaeus",
+     "name": "Lexaeus",
+     "note": "Enemy Cards · Castle Oblivion · Treasure chest in any bounty room after clearing Riku's story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 99
+     }
+    },
+    {
+     "id": "cards-sora.zexion",
+     "name": "Zexion",
+     "note": "Enemy Cards · Destiny Islands · Treasure chest in any bounty room after clearing Riku's story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 100
+     }
+    },
+    {
+     "id": "cards-sora.saix",
+     "name": "Saïx",
+     "note": "Enemy Cards · Traverse Town · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 101
+     }
+    },
+    {
+     "id": "cards-sora.axel",
+     "name": "Axel",
+     "note": "Enemy Cards · Castle Oblivion · During Castle Oblivion",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 102
+     }
+    },
+    {
+     "id": "cards-sora.demyx",
+     "name": "Demyx",
+     "note": "Enemy Cards · Atlantica · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 103
+     }
+    },
+    {
+     "id": "cards-sora.luxord",
+     "name": "Luxord",
+     "note": "Enemy Cards · Agrabah · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 104
+     }
+    },
+    {
+     "id": "cards-sora.marluxia",
+     "name": "Marluxia",
+     "note": "Enemy Cards · Castle Oblivion · During Castle Oblivion",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 105
+     }
+    },
+    {
+     "id": "cards-sora.larxene",
+     "name": "Larxene",
+     "note": "Enemy Cards · Castle Oblivion · During Castle Oblivion",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 106
+     }
+    },
+    {
+     "id": "cards-sora.roxas",
+     "name": "Roxas",
+     "note": "Enemy Cards · Twilight Town · Treasure chest in Room of Rewards (2nd reward) after watching all Kingdom Hearts 358/2 Days cutscenes",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 107
+     }
+    },
+    {
+     "id": "cards-sora.tranquil-darkness",
+     "name": "Tranquil Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 108
+     }
+    },
+    {
+     "id": "cards-sora.teeming-darkness",
+     "name": "Teeming Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 109
+     }
+    },
+    {
+     "id": "cards-sora.feeble-darkness",
+     "name": "Feeble Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 110
+     }
+    },
+    {
+     "id": "cards-sora.almighty-darkness",
+     "name": "Almighty Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 111
+     }
+    },
+    {
+     "id": "cards-sora.sleeping-darkness",
+     "name": "Sleeping Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 112
+     }
+    },
+    {
+     "id": "cards-sora.looming-darkness",
+     "name": "Looming Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 113
+     }
+    },
+    {
+     "id": "cards-sora.premium-room",
+     "name": "Premium Room",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 114
+     }
+    },
+    {
+     "id": "cards-sora.white-room",
+     "name": "White Room",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 115
+     }
+    },
+    {
+     "id": "cards-sora.black-room",
+     "name": "Black Room",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 116
+     }
+    },
+    {
+     "id": "cards-sora.bottomless-darkness",
+     "name": "Bottomless Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 117
+     }
+    },
+    {
+     "id": "cards-sora.roulette-room",
+     "name": "Roulette Room",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 118
+     }
+    },
+    {
+     "id": "cards-sora.martial-waking",
+     "name": "Martial Waking",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 119
+     }
+    },
+    {
+     "id": "cards-sora.sorcerous-waking",
+     "name": "Sorcerous Waking",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 120
+     }
+    },
+    {
+     "id": "cards-sora.alchemic-waking",
+     "name": "Alchemic Waking",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 121
+     }
+    },
+    {
+     "id": "cards-sora.meeting-ground",
+     "name": "Meeting Ground",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 122
+     }
+    },
+    {
+     "id": "cards-sora.stagnant-space",
+     "name": "Stagnant Space",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 123
+     }
+    },
+    {
+     "id": "cards-sora.strong-initiative",
+     "name": "Strong Initiative",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 124
+     }
+    },
+    {
+     "id": "cards-sora.lasting-daze",
+     "name": "Lasting Daze",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 125
+     }
+    },
+    {
+     "id": "cards-sora.calm-bounty",
+     "name": "Calm Bounty",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 126
+     }
+    },
+    {
+     "id": "cards-sora.guarded-trove",
+     "name": "Guarded Trove",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 127
+     }
+    },
+    {
+     "id": "cards-sora.false-bounty",
+     "name": "False Bounty",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 128
+     }
+    },
+    {
+     "id": "cards-sora.moment-s-reprieve",
+     "name": "Moment's Reprieve",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 129
+     }
+    },
+    {
+     "id": "cards-sora.mingling-worlds",
+     "name": "Mingling Worlds",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 130
+     }
+    },
+    {
+     "id": "cards-sora.moogle-room",
+     "name": "Moogle Room",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 131
+     }
+    },
+    {
+     "id": "cards-sora.key-to-rewards",
+     "name": "Key to Rewards",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 132
+     }
+    },
+    {
+     "id": "cards-sora.key-of-beginnings",
+     "name": "Key of Beginnings",
+     "note": "Map Cards · All floors · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 133
+     }
+    },
+    {
+     "id": "cards-sora.key-of-guidance",
+     "name": "Key of Guidance",
+     "note": "Map Cards · All floors · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 134
+     }
+    },
+    {
+     "id": "cards-sora.key-to-truth",
+     "name": "Key to Truth",
+     "note": "Map Cards · All floors · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 135
+     }
+    },
+    {
+     "id": "cards-sora.random-joker",
+     "name": "Random Joker",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 136
+     }
+    },
+    {
+     "id": "cards-sora.traverse-town",
+     "name": "Traverse Town",
+     "note": "World Cards · Castle Oblivion 1F · Received by default",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 137
+     }
+    },
+    {
+     "id": "cards-sora.agrabah",
+     "name": "Agrabah",
+     "note": "World Cards · Castle Oblivion 1F · Clear Floor 1",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 138
+     }
+    },
+    {
+     "id": "cards-sora.olympus-coliseum",
+     "name": "Olympus Coliseum",
+     "note": "World Cards · Castle Oblivion 1F · Clear Floor 1",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 139
+     }
+    },
+    {
+     "id": "cards-sora.wonderland",
+     "name": "Wonderland",
+     "note": "World Cards · Castle Oblivion 1F · Clear Floor 1",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 140
+     }
+    },
+    {
+     "id": "cards-sora.monstro",
+     "name": "Monstro",
+     "note": "World Cards · Castle Oblivion 1F · Clear Floor 1",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 141
+     }
+    },
+    {
+     "id": "cards-sora.halloween-town",
+     "name": "Halloween Town",
+     "note": "World Cards · Castle Oblivion 1F · Clear Floor 1",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 142
+     }
+    },
+    {
+     "id": "cards-sora.atlantica",
+     "name": "Atlantica",
+     "note": "World Cards · Castle Oblivion 6F · Clear Floor 6",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 143
+     }
+    },
+    {
+     "id": "cards-sora.neverland",
+     "name": "Neverland",
+     "note": "World Cards · Castle Oblivion 6F · Clear Floor 6",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 144
+     }
+    },
+    {
+     "id": "cards-sora.hollow-bastion",
+     "name": "Hollow Bastion",
+     "note": "World Cards · Castle Oblivion 6F · Clear Floor 6",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 145
+     }
+    },
+    {
+     "id": "cards-sora.100-acre-wood",
+     "name": "100 Acre Wood",
+     "note": "World Cards · Castle Oblivion 6F · Clear Floor 6",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 146
+     }
+    },
+    {
+     "id": "cards-sora.twilight-town",
+     "name": "Twilight Town",
+     "note": "World Cards · Castle Oblivion 10F · Clear Floor 10",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 147
+     }
+    },
+    {
+     "id": "cards-sora.destiny-islands",
+     "name": "Destiny Islands",
+     "note": "World Cards · Castle Oblivion 11F · Clear Floor 11",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 148
+     }
+    },
+    {
+     "id": "cards-sora.gimmick-card",
+     "name": "Gimmick Card",
+     "note": "Gimmick Cards · Pick it up during certain boss fights (this is the only missable card in the game, so make sure to pick it up at least once)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 149
+     }
+    },
+    {
+     "id": "cards-sora.gold-card",
+     "name": "Gold Card",
+     "note": "Special Cards · Any floor · Treasure chest in any bounty room after collecting every other card in the game (this card doesn't count towards the achievement)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 150
+     }
+    },
+    {
+     "id": "cards-sora.platinum-card",
+     "name": "Platinum Card",
+     "note": "Special Cards · Any floor · Treasure chest in any bounty room after collecting every other card in the game (this card doesn't count towards the achievement)",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "cards_sora",
+      "index": 151
+     }
+    }
+   ]
+  },
+  {
+   "id": "cards-riku",
+   "title": "Card Index (Riku)",
+   "items": [
+    {
+     "id": "cards-riku.soul-eater",
+     "name": "Soul Eater",
+     "note": "Battle Cards · Received by default",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 0
+     }
+    },
+    {
+     "id": "cards-riku.potion",
+     "name": "Potion",
+     "note": "Battle Cards · Twilight Town · Reach Twilight Town",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 1
+     }
+    },
+    {
+     "id": "cards-riku.hi-potion",
+     "name": "Hi-Potion",
+     "note": "Battle Cards · Received by default",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 2
+     }
+    },
+    {
+     "id": "cards-riku.the-king",
+     "name": "The King",
+     "note": "Battle Cards · Received by default",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 3
+     }
+    },
+    {
+     "id": "cards-riku.gimmick-card",
+     "name": "Gimmick Card",
+     "note": "Battle Cards · Pick it up during certain boss fights (this is the only missable card in the game, so make sure to pick it up at least once)",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 4
+     }
+    },
+    {
+     "id": "cards-riku.shadow",
+     "name": "Shadow",
+     "note": "Enemy Cards · Twilight Town · Reach Twilight Town",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 5
+     }
+    },
+    {
+     "id": "cards-riku.large-body",
+     "name": "Large Body",
+     "note": "Enemy Cards · Wonderland · Reach Wonderland",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 6
+     }
+    },
+    {
+     "id": "cards-riku.powerwild",
+     "name": "Powerwild",
+     "note": "Enemy Cards · Olympus Coliseum · Reach Olympus Coliseum",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 7
+     }
+    },
+    {
+     "id": "cards-riku.fat-bandit",
+     "name": "Fat Bandit",
+     "note": "Enemy Cards · Agrabah · Reach Agrabah",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 8
+     }
+    },
+    {
+     "id": "cards-riku.search-ghost",
+     "name": "Search Ghost",
+     "note": "Enemy Cards · Monstro · Reach Monstro",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 9
+     }
+    },
+    {
+     "id": "cards-riku.sea-neon",
+     "name": "Sea Neon",
+     "note": "Enemy Cards · Atlantica · Reach Atlantica",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 10
+     }
+    },
+    {
+     "id": "cards-riku.wight-knight",
+     "name": "Wight Knight",
+     "note": "Enemy Cards · Halloween Town · Reach Halloween Town",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 11
+     }
+    },
+    {
+     "id": "cards-riku.pirate",
+     "name": "Pirate",
+     "note": "Enemy Cards · Neverland · Reach Neverland",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 12
+     }
+    },
+    {
+     "id": "cards-riku.defender",
+     "name": "Defender",
+     "note": "Enemy Cards · Hollow Bastion · Reach Hollow Bastion",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 13
+     }
+    },
+    {
+     "id": "cards-riku.darkball",
+     "name": "Darkball",
+     "note": "Enemy Cards · Atlantica · Reach Atlantica",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 14
+     }
+    },
+    {
+     "id": "cards-riku.guard-armor",
+     "name": "Guard Armor",
+     "note": "Enemy Cards · Traverse Town · Clear Traverse Town",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 15
+     }
+    },
+    {
+     "id": "cards-riku.parasite-cage",
+     "name": "Parasite Cage",
+     "note": "Enemy Cards · Monstro · Clear Monstro",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 16
+     }
+    },
+    {
+     "id": "cards-riku.trickmaster",
+     "name": "Trickmaster",
+     "note": "Enemy Cards · Wonderland · Clear Wonderland",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 17
+     }
+    },
+    {
+     "id": "cards-riku.darkside",
+     "name": "Darkside",
+     "note": "Enemy Cards · Destiny Islands · Defeat Darkside in Destiny Islands",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 18
+     }
+    },
+    {
+     "id": "cards-riku.hades",
+     "name": "Hades",
+     "note": "Enemy Cards · Olympus Coliseum · Clear Olympus Coliseum",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 19
+     }
+    },
+    {
+     "id": "cards-riku.jafar-genie",
+     "name": "Jafar-Genie",
+     "note": "Enemy Cards · Agrabah · Clear Agrabah",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 20
+     }
+    },
+    {
+     "id": "cards-riku.oogie-boogie",
+     "name": "Oogie Boogie",
+     "note": "Enemy Cards · Halloween Town · Clear Halloween Town",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 21
+     }
+    },
+    {
+     "id": "cards-riku.ursula",
+     "name": "Ursula",
+     "note": "Enemy Cards · Atlantica · Clear Atlantica",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 22
+     }
+    },
+    {
+     "id": "cards-riku.hook",
+     "name": "Hook",
+     "note": "Enemy Cards · Neverland · Clear Neverland",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 23
+     }
+    },
+    {
+     "id": "cards-riku.dragon-maleficent",
+     "name": "Dragon Maleficent",
+     "note": "Enemy Cards · Hollow Bastion · Clear Hollow Bastion",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 24
+     }
+    },
+    {
+     "id": "cards-riku.lexaeus",
+     "name": "Lexaeus",
+     "note": "Enemy Cards · Castle Oblivion · During Castle Oblivion",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 25
+     }
+    },
+    {
+     "id": "cards-riku.zexion",
+     "name": "Zexion",
+     "note": "Enemy Cards · Destiny Islands · Clear Destiny Islands",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 26
+     }
+    },
+    {
+     "id": "cards-riku.tranquil-darkness",
+     "name": "Tranquil Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 27
+     }
+    },
+    {
+     "id": "cards-riku.teeming-darkness",
+     "name": "Teeming Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 28
+     }
+    },
+    {
+     "id": "cards-riku.feeble-darkness",
+     "name": "Feeble Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 29
+     }
+    },
+    {
+     "id": "cards-riku.almighty-darkness",
+     "name": "Almighty Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 30
+     }
+    },
+    {
+     "id": "cards-riku.sleeping-darkness",
+     "name": "Sleeping Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 31
+     }
+    },
+    {
+     "id": "cards-riku.looming-darkness",
+     "name": "Looming Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 32
+     }
+    },
+    {
+     "id": "cards-riku.black-room",
+     "name": "Black Room",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 33
+     }
+    },
+    {
+     "id": "cards-riku.bottomless-darkness",
+     "name": "Bottomless Darkness",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 34
+     }
+    },
+    {
+     "id": "cards-riku.roulette-room",
+     "name": "Roulette Room",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 35
+     }
+    },
+    {
+     "id": "cards-riku.martial-waking",
+     "name": "Martial Waking",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 36
+     }
+    },
+    {
+     "id": "cards-riku.meeting-ground",
+     "name": "Meeting Ground",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 37
+     }
+    },
+    {
+     "id": "cards-riku.stagnant-space",
+     "name": "Stagnant Space",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 38
+     }
+    },
+    {
+     "id": "cards-riku.strong-initiative",
+     "name": "Strong Initiative",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 39
+     }
+    },
+    {
+     "id": "cards-riku.lasting-daze",
+     "name": "Lasting Daze",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 40
+     }
+    },
+    {
+     "id": "cards-riku.moment-s-reprieve",
+     "name": "Moment's Reprieve",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 41
+     }
+    },
+    {
+     "id": "cards-riku.mingling-worlds",
+     "name": "Mingling Worlds",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 42
+     }
+    },
+    {
+     "id": "cards-riku.key-of-beginnings",
+     "name": "Key of Beginnings",
+     "note": "Map Cards · All floors · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 43
+     }
+    },
+    {
+     "id": "cards-riku.key-of-guidance",
+     "name": "Key of Guidance",
+     "note": "Map Cards · All floors · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 44
+     }
+    },
+    {
+     "id": "cards-riku.key-to-truth",
+     "name": "Key to Truth",
+     "note": "Map Cards · All floors · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 45
+     }
+    },
+    {
+     "id": "cards-riku.random-joker",
+     "name": "Random Joker",
+     "note": "Map Cards · All floors · Randomly dropped at the end of battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 46
+     }
+    },
+    {
+     "id": "cards-riku.traverse-town",
+     "name": "Traverse Town",
+     "note": "World Cards · Defeat Ansem at the B12F Exit Hall · Clear Basement Floor 12",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 47
+     }
+    },
+    {
+     "id": "cards-riku.agrabah",
+     "name": "Agrabah",
+     "note": "World Cards · Defeat Ansem at the B12F Exit Hall · Clear Basement Floor 12",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 48
+     }
+    },
+    {
+     "id": "cards-riku.olympus-coliseum",
+     "name": "Olympus Coliseum",
+     "note": "World Cards · Defeat Riku Replica at the B8F Exit Hall · Clear Basement Floor 8",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 49
+     }
+    },
+    {
+     "id": "cards-riku.wonderland",
+     "name": "Wonderland",
+     "note": "World Cards · Defeat Riku Replica at the B8F Exit Hall · Clear Basement Floor 8",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 50
+     }
+    },
+    {
+     "id": "cards-riku.monstro",
+     "name": "Monstro",
+     "note": "World Cards · Defeat Ansem at the B12F Exit Hall · Clear Basement Floor 12",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 51
+     }
+    },
+    {
+     "id": "cards-riku.halloween-town",
+     "name": "Halloween Town",
+     "note": "World Cards · Defeat Riku Replica at the B8F Exit Hall · Clear Basement Floor 8",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 52
+     }
+    },
+    {
+     "id": "cards-riku.atlantica",
+     "name": "Atlantica",
+     "note": "World Cards · Defeat Riku Replica at the B8F Exit Hall · Clear Basement Floor 8",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 53
+     }
+    },
+    {
+     "id": "cards-riku.neverland",
+     "name": "Neverland",
+     "note": "World Cards · Defeat Ansem at the B12F Exit Hall · Clear Basement Floor 12",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 54
+     }
+    },
+    {
+     "id": "cards-riku.hollow-bastion",
+     "name": "Hollow Bastion",
+     "note": "World Cards · Begin the story · Received by default",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 55
+     }
+    },
+    {
+     "id": "cards-riku.twilight-town",
+     "name": "Twilight Town",
+     "note": "World Cards · Reach the B2F Entrance Hall · Clear Basement Floor 3",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 56
+     }
+    },
+    {
+     "id": "cards-riku.destiny-islands",
+     "name": "Destiny Islands",
+     "note": "World Cards · Defeat Lexaeus at the B4F Exit Hall · Clear Basement Floor 4",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 57
+     }
+    },
+    {
+     "id": "cards-riku.castle-oblivion",
+     "name": "Castle Oblivion",
+     "note": "World Cards · Reach the B2F Exit Hall · Clear Basement Floor 2",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "cards_riku",
+      "index": 58
+     }
+    }
+   ]
+  },
+  {
+   "id": "characters-sora",
+   "title": "Characters (Sora)",
+   "items": [
+    {
+     "id": "characters-sora.sora",
+     "name": "Sora",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 0
+     }
+    },
+    {
+     "id": "characters-sora.donald-duck",
+     "name": "Donald Duck",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 1
+     }
+    },
+    {
+     "id": "characters-sora.goofy",
+     "name": "Goofy",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 2
+     }
+    },
+    {
+     "id": "characters-sora.jiminy-cricket",
+     "name": "Jiminy Cricket",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 3
+     }
+    },
+    {
+     "id": "characters-sora.pluto",
+     "name": "Pluto",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 4
+     }
+    },
+    {
+     "id": "characters-sora.riku",
+     "name": "Riku",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 5
+     }
+    },
+    {
+     "id": "characters-sora.kairi",
+     "name": "Kairi",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 6
+     }
+    },
+    {
+     "id": "characters-sora.namine",
+     "name": "Naminé",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 7
+     }
+    },
+    {
+     "id": "characters-sora.riku-replica",
+     "name": "Riku Replica",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 8
+     }
+    },
+    {
+     "id": "characters-sora.vexen",
+     "name": "Vexen",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 9
+     }
+    },
+    {
+     "id": "characters-sora.axel",
+     "name": "Axel",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 10
+     }
+    },
+    {
+     "id": "characters-sora.marluxia",
+     "name": "Marluxia",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 11
+     }
+    },
+    {
+     "id": "characters-sora.larxene",
+     "name": "Larxene",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 12
+     }
+    },
+    {
+     "id": "characters-sora.simba",
+     "name": "Simba",
+     "note": "Others · Traverse Town · Clear the Room of Beginnings",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 13
+     }
+    },
+    {
+     "id": "characters-sora.dumbo",
+     "name": "Dumbo",
+     "note": "Others · Monstro · Clear the Room of Truth",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 14
+     }
+    },
+    {
+     "id": "characters-sora.bambi",
+     "name": "Bambi",
+     "note": "Others · 100 Acre Wood · Clear the story of this world",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 15
+     }
+    },
+    {
+     "id": "characters-sora.mushu",
+     "name": "Mushu",
+     "note": "Others · Hollow Bastion · Treasure chest in Room of Rewards",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 16
+     }
+    },
+    {
+     "id": "characters-sora.the-moogles",
+     "name": "The Moogles",
+     "note": "Others · All floors · Use a Moogle Room card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 17
+     }
+    },
+    {
+     "id": "characters-sora.leon",
+     "name": "Leon",
+     "note": "Traverse Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 18
+     }
+    },
+    {
+     "id": "characters-sora.yuffie",
+     "name": "Yuffie",
+     "note": "Traverse Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 19
+     }
+    },
+    {
+     "id": "characters-sora.aerith",
+     "name": "Aerith",
+     "note": "Traverse Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 20
+     }
+    },
+    {
+     "id": "characters-sora.cid",
+     "name": "Cid",
+     "note": "Traverse Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 21
+     }
+    },
+    {
+     "id": "characters-sora.alice",
+     "name": "Alice",
+     "note": "Wonderland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 22
+     }
+    },
+    {
+     "id": "characters-sora.the-queen-of-hearts",
+     "name": "The Queen of Hearts",
+     "note": "Wonderland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 23
+     }
+    },
+    {
+     "id": "characters-sora.the-white-rabbit",
+     "name": "The White Rabbit",
+     "note": "Wonderland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 24
+     }
+    },
+    {
+     "id": "characters-sora.card-of-hearts",
+     "name": "Card of Hearts",
+     "note": "Wonderland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 25
+     }
+    },
+    {
+     "id": "characters-sora.card-of-spades",
+     "name": "Card of Spades",
+     "note": "Wonderland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 26
+     }
+    },
+    {
+     "id": "characters-sora.the-chesire-cat",
+     "name": "The Chesire Cat",
+     "note": "Wonderland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 27
+     }
+    },
+    {
+     "id": "characters-sora.hercules",
+     "name": "Hercules",
+     "note": "Olympus Coliseum · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 28
+     }
+    },
+    {
+     "id": "characters-sora.philoctetes",
+     "name": "Philoctetes",
+     "note": "Olympus Coliseum · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 29
+     }
+    },
+    {
+     "id": "characters-sora.hades",
+     "name": "Hades",
+     "note": "Olympus Coliseum · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 30
+     }
+    },
+    {
+     "id": "characters-sora.cloud",
+     "name": "Cloud",
+     "note": "Olympus Coliseum · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 31
+     }
+    },
+    {
+     "id": "characters-sora.aladdin",
+     "name": "Aladdin",
+     "note": "Agrabah · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 32
+     }
+    },
+    {
+     "id": "characters-sora.genie",
+     "name": "Genie",
+     "note": "Agrabah · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 33
+     }
+    },
+    {
+     "id": "characters-sora.jasmine",
+     "name": "Jasmine",
+     "note": "Agrabah · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 34
+     }
+    },
+    {
+     "id": "characters-sora.iago",
+     "name": "Iago",
+     "note": "Agrabah · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 35
+     }
+    },
+    {
+     "id": "characters-sora.jafar",
+     "name": "Jafar",
+     "note": "Agrabah · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 36
+     }
+    },
+    {
+     "id": "characters-sora.jafar-genie",
+     "name": "Jafar-Genie",
+     "note": "Agrabah · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 37
+     }
+    },
+    {
+     "id": "characters-sora.sora-2",
+     "name": "Sora",
+     "note": "Halloween Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 38
+     }
+    },
+    {
+     "id": "characters-sora.donald-duck-2",
+     "name": "Donald Duck",
+     "note": "Halloween Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 39
+     }
+    },
+    {
+     "id": "characters-sora.goofy-2",
+     "name": "Goofy",
+     "note": "Halloween Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 40
+     }
+    },
+    {
+     "id": "characters-sora.jack",
+     "name": "Jack",
+     "note": "Halloween Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 41
+     }
+    },
+    {
+     "id": "characters-sora.sally",
+     "name": "Sally",
+     "note": "Halloween Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 42
+     }
+    },
+    {
+     "id": "characters-sora.dr-finkelstein",
+     "name": "Dr. Finkelstein",
+     "note": "Halloween Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 43
+     }
+    },
+    {
+     "id": "characters-sora.oogie-boogie",
+     "name": "Oogie Boogie",
+     "note": "Halloween Town · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 44
+     }
+    },
+    {
+     "id": "characters-sora.pinocchio",
+     "name": "Pinocchio",
+     "note": "Monstro · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 45
+     }
+    },
+    {
+     "id": "characters-sora.geppetto",
+     "name": "Geppetto",
+     "note": "Monstro · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 46
+     }
+    },
+    {
+     "id": "characters-sora.ariel",
+     "name": "Ariel",
+     "note": "Atlantica · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 47
+     }
+    },
+    {
+     "id": "characters-sora.sebastian",
+     "name": "Sebastian",
+     "note": "Atlantica · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 48
+     }
+    },
+    {
+     "id": "characters-sora.flounder",
+     "name": "Flounder",
+     "note": "Atlantica · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 49
+     }
+    },
+    {
+     "id": "characters-sora.ursula",
+     "name": "Ursula",
+     "note": "Atlantica · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 50
+     }
+    },
+    {
+     "id": "characters-sora.peter-pan",
+     "name": "Peter Pan",
+     "note": "Neverland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 51
+     }
+    },
+    {
+     "id": "characters-sora.tinker-bell",
+     "name": "Tinker Bell",
+     "note": "Neverland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 52
+     }
+    },
+    {
+     "id": "characters-sora.wendy",
+     "name": "Wendy",
+     "note": "Neverland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 53
+     }
+    },
+    {
+     "id": "characters-sora.hook",
+     "name": "Hook",
+     "note": "Neverland · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 54
+     }
+    },
+    {
+     "id": "characters-sora.the-beast",
+     "name": "The Beast",
+     "note": "Hollow Bastion · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 55
+     }
+    },
+    {
+     "id": "characters-sora.belle",
+     "name": "Belle",
+     "note": "Hollow Bastion · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 56
+     }
+    },
+    {
+     "id": "characters-sora.maleficent",
+     "name": "Maleficent",
+     "note": "Hollow Bastion · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 57
+     }
+    },
+    {
+     "id": "characters-sora.dragon-maleficent",
+     "name": "Dragon Maleficent",
+     "note": "Hollow Bastion · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 58
+     }
+    },
+    {
+     "id": "characters-sora.winnie-the-pooh",
+     "name": "Winnie the Pooh",
+     "note": "100 Acre Wood · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 59
+     }
+    },
+    {
+     "id": "characters-sora.piglet",
+     "name": "Piglet",
+     "note": "100 Acre Wood · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 60
+     }
+    },
+    {
+     "id": "characters-sora.owl",
+     "name": "Owl",
+     "note": "100 Acre Wood · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 61
+     }
+    },
+    {
+     "id": "characters-sora.roo",
+     "name": "Roo",
+     "note": "100 Acre Wood · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 62
+     }
+    },
+    {
+     "id": "characters-sora.eeyore",
+     "name": "Eeyore",
+     "note": "100 Acre Wood · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 63
+     }
+    },
+    {
+     "id": "characters-sora.tigger",
+     "name": "Tigger",
+     "note": "100 Acre Wood · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 64
+     }
+    },
+    {
+     "id": "characters-sora.rabbit",
+     "name": "Rabbit",
+     "note": "100 Acre Wood · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 65
+     }
+    },
+    {
+     "id": "characters-sora.tidus",
+     "name": "Tidus",
+     "note": "Destiny Islands · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 66
+     }
+    },
+    {
+     "id": "characters-sora.wakka",
+     "name": "Wakka",
+     "note": "Destiny Islands · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 67
+     }
+    },
+    {
+     "id": "characters-sora.selphie",
+     "name": "Selphie",
+     "note": "Destiny Islands · Received during the story",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 68
+     }
+    },
+    {
+     "id": "characters-sora.shadow",
+     "name": "Shadow",
+     "note": "The Heartless · All early floors · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 69
+     }
+    },
+    {
+     "id": "characters-sora.soldier",
+     "name": "Soldier",
+     "note": "The Heartless · Traverse Town, Wonderland, Twilight Town · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 70
+     }
+    },
+    {
+     "id": "characters-sora.large-body",
+     "name": "Large Body",
+     "note": "The Heartless · Olympus Coliseum, Wonderland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 71
+     }
+    },
+    {
+     "id": "characters-sora.red-nocturne",
+     "name": "Red Nocturne",
+     "note": "The Heartless · Traverse Town, Wonderland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 72
+     }
+    },
+    {
+     "id": "characters-sora.blue-rapsody",
+     "name": "Blue Rapsody",
+     "note": "The Heartless · Traverse Town, Olympus Coliseum · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 73
+     }
+    },
+    {
+     "id": "characters-sora.yellow-opera",
+     "name": "Yellow Opera",
+     "note": "The Heartless · Agrabah, Monstro, Neverland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 74
+     }
+    },
+    {
+     "id": "characters-sora.green-requiem",
+     "name": "Green Requiem",
+     "note": "The Heartless · Agrabah, Monstro · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 75
+     }
+    },
+    {
+     "id": "characters-sora.powerwild",
+     "name": "Powerwild",
+     "note": "The Heartless · Olympus Coliseum · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 76
+     }
+    },
+    {
+     "id": "characters-sora.bouncywild",
+     "name": "Bouncywild",
+     "note": "The Heartless · Olympus Coliseum · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 77
+     }
+    },
+    {
+     "id": "characters-sora.air-soldier",
+     "name": "Air Soldier",
+     "note": "The Heartless · Monstro, Halloween Town · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 78
+     }
+    },
+    {
+     "id": "characters-sora.bandit",
+     "name": "Bandit",
+     "note": "The Heartless · Agrabah · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 79
+     }
+    },
+    {
+     "id": "characters-sora.fat-bandit",
+     "name": "Fat Bandit",
+     "note": "The Heartless · Agrabah · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 80
+     }
+    },
+    {
+     "id": "characters-sora.barrel-spider",
+     "name": "Barrel Spider",
+     "note": "The Heartless · Agrabah, Neverland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 81
+     }
+    },
+    {
+     "id": "characters-sora.search-ghost",
+     "name": "Search Ghost",
+     "note": "The Heartless · Halloween Town, Atlantica · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 82
+     }
+    },
+    {
+     "id": "characters-sora.sea-neon",
+     "name": "Sea Neon",
+     "note": "The Heartless · Atlantica · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 83
+     }
+    },
+    {
+     "id": "characters-sora.screwdiver",
+     "name": "Screwdiver",
+     "note": "The Heartless · Atlantica · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 84
+     }
+    },
+    {
+     "id": "characters-sora.aquatank",
+     "name": "Aquatank",
+     "note": "The Heartless · Atlantica · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 85
+     }
+    },
+    {
+     "id": "characters-sora.wight-knight",
+     "name": "Wight Knight",
+     "note": "The Heartless · Halloween Town · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 86
+     }
+    },
+    {
+     "id": "characters-sora.gargoyle",
+     "name": "Gargoyle",
+     "note": "The Heartless · Halloween Town · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 87
+     }
+    },
+    {
+     "id": "characters-sora.pirate",
+     "name": "Pirate",
+     "note": "The Heartless · Neverland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 88
+     }
+    },
+    {
+     "id": "characters-sora.air-pirate",
+     "name": "Air Pirate",
+     "note": "The Heartless · Neverland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 89
+     }
+    },
+    {
+     "id": "characters-sora.darkball",
+     "name": "Darkball",
+     "note": "The Heartless · Destiny Islands, Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 90
+     }
+    },
+    {
+     "id": "characters-sora.defender",
+     "name": "Defender",
+     "note": "The Heartless · Hollow Bastion, Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 91
+     }
+    },
+    {
+     "id": "characters-sora.wyvern",
+     "name": "Wyvern",
+     "note": "The Heartless · Hollow Bastion, Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 92
+     }
+    },
+    {
+     "id": "characters-sora.wizard",
+     "name": "Wizard",
+     "note": "The Heartless · Hollow Bastion, Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 93
+     }
+    },
+    {
+     "id": "characters-sora.neoshadow",
+     "name": "Neoshadow",
+     "note": "The Heartless · Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 94
+     }
+    },
+    {
+     "id": "characters-sora.white-mushroom",
+     "name": "White Mushroom",
+     "note": "The Heartless · All floors · Use a White Room card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 95
+     }
+    },
+    {
+     "id": "characters-sora.black-fungus",
+     "name": "Black Fungus",
+     "note": "The Heartless · All floors · Use a Black Room card",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 96
+     }
+    },
+    {
+     "id": "characters-sora.creeper-plant",
+     "name": "Creeper Plant",
+     "note": "The Heartless · Wonderland, Destiny Islands · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 97
+     }
+    },
+    {
+     "id": "characters-sora.tornado-step",
+     "name": "Tornado Step",
+     "note": "The Heartless · Monstro, Destiny Islands · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 98
+     }
+    },
+    {
+     "id": "characters-sora.crescendo",
+     "name": "Crescendo",
+     "note": "The Heartless · Wonderland, Destiny Islands · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 99
+     }
+    },
+    {
+     "id": "characters-sora.guard-armor",
+     "name": "Guard Armor",
+     "note": "The Heartless · Traverse Town · Clear Traverse Town",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 100
+     }
+    },
+    {
+     "id": "characters-sora.parasite-cage",
+     "name": "Parasite Cage",
+     "note": "The Heartless · Monstro · Clear Monstro",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 101
+     }
+    },
+    {
+     "id": "characters-sora.trickmaster",
+     "name": "Trickmaster",
+     "note": "The Heartless · Wonderland · Clear Wonderland",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 102
+     }
+    },
+    {
+     "id": "characters-sora.darkside",
+     "name": "Darkside",
+     "note": "The Heartless · Destiny Islands · Clear Destiny Islands",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "chars_sora",
+      "index": 103
+     }
+    }
+   ]
+  },
+  {
+   "id": "characters-riku",
+   "title": "Characters (Riku)",
+   "items": [
+    {
+     "id": "characters-riku.riku",
+     "name": "Riku",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 0
+     }
+    },
+    {
+     "id": "characters-riku.riku-halloween-town",
+     "name": "Riku (Halloween Town)",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 1
+     }
+    },
+    {
+     "id": "characters-riku.the-king",
+     "name": "The King",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 2
+     }
+    },
+    {
+     "id": "characters-riku.the-king-halloween-town",
+     "name": "The King (Halloween Town)",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 3
+     }
+    },
+    {
+     "id": "characters-riku.sora",
+     "name": "Sora",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 4
+     }
+    },
+    {
+     "id": "characters-riku.kairi",
+     "name": "Kairi",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 5
+     }
+    },
+    {
+     "id": "characters-riku.namine",
+     "name": "Naminé",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 6
+     }
+    },
+    {
+     "id": "characters-riku.riku-replica",
+     "name": "Riku Replica",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 7
+     }
+    },
+    {
+     "id": "characters-riku.diz",
+     "name": "DiZ",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 8
+     }
+    },
+    {
+     "id": "characters-riku.ansem",
+     "name": "Ansem",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 9
+     }
+    },
+    {
+     "id": "characters-riku.vexen",
+     "name": "Vexen",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 10
+     }
+    },
+    {
+     "id": "characters-riku.lexaeus",
+     "name": "Lexaeus",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 11
+     }
+    },
+    {
+     "id": "characters-riku.zexion",
+     "name": "Zexion",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 12
+     }
+    },
+    {
+     "id": "characters-riku.axel",
+     "name": "Axel",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 13
+     }
+    },
+    {
+     "id": "characters-riku.marluxia",
+     "name": "Marluxia",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 14
+     }
+    },
+    {
+     "id": "characters-riku.larxene",
+     "name": "Larxene",
+     "note": "Characters I · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 15
+     }
+    },
+    {
+     "id": "characters-riku.maleficent",
+     "name": "Maleficent",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 16
+     }
+    },
+    {
+     "id": "characters-riku.jafar-genie",
+     "name": "Jafar-Genie",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 17
+     }
+    },
+    {
+     "id": "characters-riku.ursula",
+     "name": "Ursula",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 18
+     }
+    },
+    {
+     "id": "characters-riku.hades",
+     "name": "Hades",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 19
+     }
+    },
+    {
+     "id": "characters-riku.oogie-boogie",
+     "name": "Oogie Boogie",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 20
+     }
+    },
+    {
+     "id": "characters-riku.hook",
+     "name": "Hook",
+     "note": "Characters II · Received during the story",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 21
+     }
+    },
+    {
+     "id": "characters-riku.shadow",
+     "name": "Shadow",
+     "note": "The Heartless · All early floors · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 22
+     }
+    },
+    {
+     "id": "characters-riku.soldier",
+     "name": "Soldier",
+     "note": "The Heartless · Traverse Town, Wonderland, Twilight Town · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 23
+     }
+    },
+    {
+     "id": "characters-riku.large-body",
+     "name": "Large Body",
+     "note": "The Heartless · Olympus Coliseum, Wonderland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 24
+     }
+    },
+    {
+     "id": "characters-riku.red-nocturne",
+     "name": "Red Nocturne",
+     "note": "The Heartless · Traverse Town, Wonderland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 25
+     }
+    },
+    {
+     "id": "characters-riku.blue-rapsody",
+     "name": "Blue Rapsody",
+     "note": "The Heartless · Traverse Town, Olympus Coliseum · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 26
+     }
+    },
+    {
+     "id": "characters-riku.yellow-opera",
+     "name": "Yellow Opera",
+     "note": "The Heartless · Agrabah, Monstro, Neverland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 27
+     }
+    },
+    {
+     "id": "characters-riku.green-requiem",
+     "name": "Green Requiem",
+     "note": "The Heartless · Agrabah, Monstro · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 28
+     }
+    },
+    {
+     "id": "characters-riku.powerwild",
+     "name": "Powerwild",
+     "note": "The Heartless · Olympus Coliseum · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 29
+     }
+    },
+    {
+     "id": "characters-riku.bouncywild",
+     "name": "Bouncywild",
+     "note": "The Heartless · Olympus Coliseum · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 30
+     }
+    },
+    {
+     "id": "characters-riku.air-soldier",
+     "name": "Air Soldier",
+     "note": "The Heartless · Monstro, Halloween Town · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 31
+     }
+    },
+    {
+     "id": "characters-riku.bandit",
+     "name": "Bandit",
+     "note": "The Heartless · Agrabah · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 32
+     }
+    },
+    {
+     "id": "characters-riku.fat-bandit",
+     "name": "Fat Bandit",
+     "note": "The Heartless · Agrabah · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 33
+     }
+    },
+    {
+     "id": "characters-riku.barrel-spider",
+     "name": "Barrel Spider",
+     "note": "The Heartless · Agrabah, Neverland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 34
+     }
+    },
+    {
+     "id": "characters-riku.search-ghost",
+     "name": "Search Ghost",
+     "note": "The Heartless · Halloween Town, Atlantica · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 35
+     }
+    },
+    {
+     "id": "characters-riku.sea-neon",
+     "name": "Sea Neon",
+     "note": "The Heartless · Atlantica · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 36
+     }
+    },
+    {
+     "id": "characters-riku.screwdiver",
+     "name": "Screwdiver",
+     "note": "The Heartless · Atlantica · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 37
+     }
+    },
+    {
+     "id": "characters-riku.aquatank",
+     "name": "Aquatank",
+     "note": "The Heartless · Atlantica · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 38
+     }
+    },
+    {
+     "id": "characters-riku.wight-knight",
+     "name": "Wight Knight",
+     "note": "The Heartless · Halloween Town · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 39
+     }
+    },
+    {
+     "id": "characters-riku.gargoyle",
+     "name": "Gargoyle",
+     "note": "The Heartless · Halloween Town · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 40
+     }
+    },
+    {
+     "id": "characters-riku.pirate",
+     "name": "Pirate",
+     "note": "The Heartless · Neverland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 41
+     }
+    },
+    {
+     "id": "characters-riku.air-pirate",
+     "name": "Air Pirate",
+     "note": "The Heartless · Neverland · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 42
+     }
+    },
+    {
+     "id": "characters-riku.darkball",
+     "name": "Darkball",
+     "note": "The Heartless · Destiny Islands, Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 43
+     }
+    },
+    {
+     "id": "characters-riku.defender",
+     "name": "Defender",
+     "note": "The Heartless · Hollow Bastion, Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 44
+     }
+    },
+    {
+     "id": "characters-riku.wyvern",
+     "name": "Wyvern",
+     "note": "The Heartless · Hollow Bastion, Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 45
+     }
+    },
+    {
+     "id": "characters-riku.wizard",
+     "name": "Wizard",
+     "note": "The Heartless · Hollow Bastion, Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 46
+     }
+    },
+    {
+     "id": "characters-riku.neoshadow",
+     "name": "Neoshadow",
+     "note": "The Heartless · Castle Oblivion · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 47
+     }
+    },
+    {
+     "id": "characters-riku.black-fungus",
+     "name": "Black Fungus",
+     "note": "The Heartless · All floors · Use a Black Room card",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 48
+     }
+    },
+    {
+     "id": "characters-riku.creeper-plant",
+     "name": "Creeper Plant",
+     "note": "The Heartless · Wonderland, Destiny Islands · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 49
+     }
+    },
+    {
+     "id": "characters-riku.tornado-step",
+     "name": "Tornado Step",
+     "note": "The Heartless · Monstro, Destiny Islands · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 50
+     }
+    },
+    {
+     "id": "characters-riku.crescendo",
+     "name": "Crescendo",
+     "note": "The Heartless · Wonderland, Destiny Islands · Encounter this enemy in any battle",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 51
+     }
+    },
+    {
+     "id": "characters-riku.guard-armor",
+     "name": "Guard Armor",
+     "note": "The Heartless · Traverse Town · Clear Traverse Town",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 52
+     }
+    },
+    {
+     "id": "characters-riku.parasite-cage",
+     "name": "Parasite Cage",
+     "note": "The Heartless · Monstro · Clear Monstro",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 53
+     }
+    },
+    {
+     "id": "characters-riku.trickmaster",
+     "name": "Trickmaster",
+     "note": "The Heartless · Wonderland · Clear Wonderland",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 54
+     }
+    },
+    {
+     "id": "characters-riku.darkside",
+     "name": "Darkside",
+     "note": "The Heartless · Destiny Islands · Clear Destiny Islands",
+     "target": 1,
+     "mode": "riku",
+     "check": {
+      "type": "flag",
+      "field": "chars_riku",
+      "index": 55
+     }
+    }
+   ]
+  },
+  {
+   "id": "minigames",
+   "title": "Mini-games",
+   "items": [
+    {
+     "id": "minigames.monstro-s-belly-brawl",
+     "name": "Monstro's Belly Brawl",
+     "note": "Monstro",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "minigames",
+      "index": 5
+     }
+    },
+    {
+     "id": "minigames.balloon-glider",
+     "name": "Balloon Glider",
+     "note": "100 Acre Wood · 500 points or higher",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "minigames",
+      "index": 4
+     }
+    },
+    {
+     "id": "minigames.whirlwind-plunge",
+     "name": "Whirlwind Plunge",
+     "note": "100 Acre Wood · 2000 points or higher",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "minigames",
+      "index": 3
+     }
+    },
+    {
+     "id": "minigames.bumble-rumble",
+     "name": "Bumble-Rumble",
+     "note": "100 Acre Wood · Clear all 70 bees within 1 minute and 40 seconds",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "minigames",
+      "index": 2
+     }
+    },
+    {
+     "id": "minigames.tigger-s-jump-a-thon",
+     "name": "Tigger's Jump-a-Thon",
+     "note": "100 Acre Wood · 120 points or higher",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "minigames",
+      "index": 1
+     }
+    },
+    {
+     "id": "minigames.veggie-panic",
+     "name": "Veggie Panic",
+     "note": "100 Acre Wood · 150 points or higher",
+     "target": 1,
+     "mode": "sora",
+     "check": {
+      "type": "flag",
+      "field": "minigames",
+      "index": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "achievements",
+   "title": "Achievements",
+   "items": [
+    {
+     "id": "achievements.game-clear-proud-with-sora",
+     "name": "Game Clear: Proud with Sora",
+     "note": "Gold · Clear Proud Mode with Sora and watched the ending.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_23"
+     }
+    },
+    {
+     "id": "achievements.game-clear-proud-with-riku",
+     "name": "Game Clear: Proud with Riku",
+     "note": "Silver · Clear Proud Mode with Riku and watched the ending",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_24"
+     }
+    },
+    {
+     "id": "achievements.undefeated",
+     "name": "Undefeated",
+     "note": "Silver · Clear game without using a continue.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_25"
+     }
+    },
+    {
+     "id": "achievements.natural-player-sora",
+     "name": "Natural Player Sora",
+     "note": "Silver · Clear Sora's Story on Standard.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_26"
+     }
+    },
+    {
+     "id": "achievements.natural-player-riku",
+     "name": "Natural Player Riku",
+     "note": "Bronze · Clear Riku's Story on Standard.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_27"
+     }
+    },
+    {
+     "id": "achievements.novice-player-sora",
+     "name": "Novice Player Sora",
+     "note": "Silver · Clear Sora's Story on Beginner.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_28"
+     }
+    },
+    {
+     "id": "achievements.novice-player-riku",
+     "name": "Novice Player Riku",
+     "note": "Silver · Clear Riku's Story on Beginner.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_29"
+     }
+    },
+    {
+     "id": "achievements.veggie-master",
+     "name": "Veggie Master",
+     "note": "Gold · Get a score of 150 points or higher in the Veggie Panic mini-game.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_30"
+     }
+    },
+    {
+     "id": "achievements.ace-pilot",
+     "name": "Ace Pilot",
+     "note": "Silver · Get a score of 500 points or higher in the Balloon Glider mini-game.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "2_31"
+     }
+    },
+    {
+     "id": "achievements.high-jumper",
+     "name": "High Jumper",
+     "note": "Bronze · Get a score of 120 points or higher in Tigger's Tigger's Jump-a-Thon mini-game.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_0"
+     }
+    },
+    {
+     "id": "achievements.sky-diver",
+     "name": "Sky Diver",
+     "note": "Bronze · Get a score of 2,000 points or higher in the Whirlwind Plunge mini-game",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_1"
+     }
+    },
+    {
+     "id": "achievements.bee-buster",
+     "name": "Bee Buster",
+     "note": "Bronze · Clear all 70 bees within 1 minute and 40 seconds in the Bumble-Rumble mini-game.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_2"
+     }
+    },
+    {
+     "id": "achievements.a-slumber-to-remember",
+     "name": "A Slumber to Remember",
+     "note": "Bronze · Clear Sora's story mode.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_3"
+     }
+    },
+    {
+     "id": "achievements.sleight-master",
+     "name": "Sleight Master",
+     "note": "Bronze · Obtain all of Sora's sleights.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_4"
+     }
+    },
+    {
+     "id": "achievements.card-of-memories",
+     "name": "Card of Memories",
+     "note": "Bronze · Clear Castle Oblivion 1F.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_5"
+     }
+    },
+    {
+     "id": "achievements.woven-memories",
+     "name": "Woven Memories",
+     "note": "Bronze · Clear Castle Oblivion 5F.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_6"
+     }
+    },
+    {
+     "id": "achievements.the-truth",
+     "name": "The Truth",
+     "note": "Silver · Clear Castle Oblivion 13F.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_7"
+     }
+    },
+    {
+     "id": "achievements.road-to-dawn",
+     "name": "Road to Dawn",
+     "note": "Bronze · Clear Riku's story mode.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_8"
+     }
+    },
+    {
+     "id": "achievements.hard-hitter",
+     "name": "Hard Hitter",
+     "note": "Bronze · Obtain all attack bonuses for Riku.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_9"
+     }
+    },
+    {
+     "id": "achievements.confronting-with-darkness",
+     "name": "Confronting with Darkness",
+     "note": "Bronze · Clear Castle Oblivion B12F.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_10"
+     }
+    },
+    {
+     "id": "achievements.challenge-from-the-inner-darkness",
+     "name": "Challenge from the Inner Darkness",
+     "note": "Bronze · Clear Castle Oblivion B8F.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_11"
+     }
+    },
+    {
+     "id": "achievements.overcoming-the-darkness",
+     "name": "Overcoming the Darkness",
+     "note": "Bronze · Clear Castle Oblivion B1F.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_12"
+     }
+    },
+    {
+     "id": "achievements.complete-record",
+     "name": "Complete Record",
+     "note": "Bronze · Completed all of Jiminy's Journal.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_13"
+     }
+    },
+    {
+     "id": "achievements.card-master-sora",
+     "name": "Card Master Sora",
+     "note": "Bronze · Collect all Card Collection entries in Jiminy's Journal.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_14"
+     }
+    },
+    {
+     "id": "achievements.storyteller-sora",
+     "name": "Storyteller Sora",
+     "note": "Bronze · Collect all Story entries in Jiminy's Journal.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_15"
+     }
+    },
+    {
+     "id": "achievements.character-professor-sora",
+     "name": "Character Professor Sora",
+     "note": "Bronze · Collect all Character entries in Jiminy's Journal.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_16"
+     }
+    },
+    {
+     "id": "achievements.mini-game-maniac-sora",
+     "name": "Mini-game Maniac Sora",
+     "note": "Bronze · Collect all Mini-game entries in Jiminy's Journal.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_17"
+     }
+    },
+    {
+     "id": "achievements.record-keeper-riku",
+     "name": "Record Keeper Riku",
+     "note": "Bronze · Complete all D Report entries.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_18"
+     }
+    },
+    {
+     "id": "achievements.card-master-riku",
+     "name": "Card Master Riku",
+     "note": "Bronze · Collect all Card Collection entries in D Report.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_19"
+     }
+    },
+    {
+     "id": "achievements.storyteller-riku",
+     "name": "Storyteller Riku",
+     "note": "Bronze · Collect all Story entires in the D Report.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_20"
+     }
+    },
+    {
+     "id": "achievements.character-professor-riku",
+     "name": "Character Professor Riku",
+     "note": "Bronze · Collect all Character entries in the D Report.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_21"
+     }
+    },
+    {
+     "id": "achievements.novice-deck-builder",
+     "name": "Novice Deck Builder",
+     "note": "Bronze · Edit a card deck for the first time.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_22"
+     }
+    },
+    {
+     "id": "achievements.expert-deck-builder",
+     "name": "Expert Deck Builder",
+     "note": "Bronze · Edit a card deck 500 times.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_23"
+     }
+    },
+    {
+     "id": "achievements.premium-card-maker",
+     "name": "Premium Card Maker",
+     "note": "Bronze · Make 20 cards become Premium Cards.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_24"
+     }
+    },
+    {
+     "id": "achievements.no-escape",
+     "name": "No Escape",
+     "note": "Bronze · Clear the game without escaping from a single battle.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_25"
+     }
+    },
+    {
+     "id": "achievements.level-counter-limit-sora",
+     "name": "Level Counter Limit: Sora",
+     "note": "Bronze · Sora has reached the highest level.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_26"
+     }
+    },
+    {
+     "id": "achievements.level-counter-limit-riku",
+     "name": "Level Counter Limit: Riku",
+     "note": "Bronze · Riku has reached the highest level.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_27"
+     }
+    },
+    {
+     "id": "achievements.card-breaker",
+     "name": "Card Breaker",
+     "note": "Bronze · Break an enemies card 1,500 times.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_28"
+     }
+    },
+    {
+     "id": "achievements.tightrope-walker",
+     "name": "Tightrope Walker",
+     "note": "Bronze · Replenish HP when you have less than 5% HP.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_29"
+     }
+    },
+    {
+     "id": "achievements.interceptor",
+     "name": "Interceptor",
+     "note": "Bronze · Strike an enemy before entering battle 150 times.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_30"
+     }
+    },
+    {
+     "id": "achievements.duel-master",
+     "name": "Duel Master",
+     "note": "Bronze · Win 100 duels.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "3_31"
+     }
+    },
+    {
+     "id": "achievements.battle-card-collector",
+     "name": "Battle Card Collector",
+     "note": "Bronze · Obtain over 300 battle cards.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "4_0"
+     }
+    },
+    {
+     "id": "achievements.moogle-mogul",
+     "name": "Moogle Mogul",
+     "note": "Bronze · Get over 10,000 Moogle Points.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "4_1"
+     }
+    },
+    {
+     "id": "achievements.regular-customer",
+     "name": "Regular Customer",
+     "note": "Bronze · Use over 20,000 Moogle Points at Moogle Shops.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "4_2"
+     }
+    },
+    {
+     "id": "achievements.room-creator",
+     "name": "Room Creator",
+     "note": "Bronze · Sythesize 300 rooms.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "4_3"
+     }
+    },
+    {
+     "id": "achievements.treasure-hunter",
+     "name": "Treasure Hunter",
+     "note": "Bronze · Open 10 chests from hidden rooms.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "4_4"
+     }
+    },
+    {
+     "id": "achievements.ace-striker",
+     "name": "Ace Striker",
+     "note": "Bronze · Hit an enemy with an object.",
+     "target": 1,
+     "check": {
+      "type": "achievement",
+      "key": "4_5"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Achiever",
+  "author": "manu0",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["library", "achievements", "guides", "checklist", "backlog"],
+    "description": "Achiever: one Decky plugin with Backlog Tracker, Achievement Guide, Checklist and Completed Ribbon.",
+    "image": ""
+  },
+  "version": "0.2.3"
+}

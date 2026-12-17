@@ -1,0 +1,33 @@
+{
+ "schema": 2,
+ "lists": [
+  {
+   "id": "kh1fm",
+   "appid": 2552430,
+   "title": "Kingdom Hearts Final Mix",
+   "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
+   "file": "games/kh1fm.json"
+  },
+  {
+   "id": "recom",
+   "appid": 2552430,
+   "title": "Kingdom Hearts Re:Chain of Memories",
+   "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
+   "file": "games/recom.json"
+  },
+  {
+   "id": "kh2fm",
+   "appid": 2552430,
+   "title": "Kingdom Hearts II Final Mix",
+   "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
+   "file": "games/kh2fm.json"
+  },
+  {
+   "id": "khbbsfm",
+   "appid": 2552430,
+   "title": "Kingdom Hearts Birth by Sleep Final Mix",
+   "collection": "Kingdom Hearts HD 1.5+2.5 ReMIX",
+   "file": "games/khbbsfm.json"
+  }
+ ]
+}

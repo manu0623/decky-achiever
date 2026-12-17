@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+.freebuff/
+.cloud-attachments/
+backlog.csv
+backlog.md
+backlog_detailed.csv
+tools/last_update.txt
+tools/roms.json
+tools/roms_meta.js
+dist/index.js.map
